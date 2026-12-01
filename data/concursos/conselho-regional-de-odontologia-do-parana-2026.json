@@ -34,13 +34,24 @@
     {
       "id": "doc-1",
       "tipo": "edital",
-      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-cro-pr.pdf",
-      "url_final": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-cro-pr.pdf",
-      "sha256": "fbc30c1cc379dbb154321aec8d721e77a2dd0d2b15f0462e405eac21bb629a30",
-      "coletado_em": "2026-11-30T14:22:43-03:00",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-retificado-cro-pr-1-retificacao.pdf",
+      "url_final": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-retificado-cro-pr-1-retificacao.pdf",
+      "sha256": "7d042a29d96a6cc2e3b856797f8e25229651f026a0686f12ae05c743b8fcc768",
+      "coletado_em": "2026-12-01T06:42:50-03:00",
       "fonte": "fgv",
-      "publicado_em": "2026-11-23",
-      "titulo": "Edital"
+      "publicado_em": "2026-11-30",
+      "titulo": "Edital (retificado em 30/11/2026)"
+    },
+    {
+      "id": "doc-2",
+      "tipo": "retificacao",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/1-retificacao-cro-pr.pdf",
+      "url_final": "https://conhecimento.fgv.br/sites/default/files/concursos/1-retificacao-cro-pr.pdf",
+      "sha256": "122fd43de708af0f35fc8418dec513b21d45dc6a51fdb3a5426e6daedb0fae13",
+      "coletado_em": "2026-12-01T06:42:52-03:00",
+      "fonte": "fgv",
+      "publicado_em": "2026-11-30",
+      "titulo": "1ª Retificação"
     }
   ],
   "evidencias": [
@@ -49,7 +60,7 @@
       "campo": "prazos.isencao",
       "documento": "doc-1",
       "pagina": 7,
-      "trecho": "5.2 5.3 A isenção mencionada no subitem 5.1 poderá ser solicitada no período entre 16h do dia 30 de novembro de 2026 e 16h de 02 de dezembro de 2026, no momento da inscrição, no endereço eletrônico https://conhecimento.fgv.br/concursos/cropr, devendo o candidato fazer o upload (imagem original) dos documentos comprobatórios para a obtenção da isenção.",
+      "trecho": "5.2 A isenção mencionada no subitem 5.1 poderá ser solicitada no período entre 16h do dia 30 de novembro de 2026 e 16h de 02 de dezembro de 2026, no momento da inscrição, no endereço eletrônico https://conhecimento.fgv.br/concursos/cropr, devendo o candidato fazer o upload (imagem original) dos documentos comprobatórios para a obtenção da isenção.",
       "ancora": "isenção",
       "metodo": "regex:v1",
       "aprovado_por": null,
@@ -74,5 +85,5 @@
     "url": "https://conhecimento.fgv.br/concursos/cropr",
     "data_dou": null
   },
-  "conferido_em": "2026-11-30T14:22:44-03:00"
+  "conferido_em": "2026-12-01T06:42:52-03:00"
 }
