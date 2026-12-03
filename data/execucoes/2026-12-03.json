@@ -1,11 +1,11 @@
 {
   "aocp": {
-    "inicio": "2026-12-03T02:38:35-03:00",
-    "fim": "2026-12-03T02:39:14-03:00",
+    "inicio": "2026-12-03T17:58:01-03:00",
+    "fim": "2026-12-03T17:58:42-03:00",
     "erro_fonte": null,
     "contagem": {
       "fora_do_escopo": 9,
-      "erro": 8
+      "erro": 9
     },
     "registros": [
       {
@@ -34,6 +34,16 @@
         "titulo": "IFG - Instituto Federal de Educação, Ciência e Tecnologia de Goiás - GO",
         "situacao": "erro",
         "detalhe": "ErroColeta: https://arquivos-site.institutoaocp.org.br/publicacoes/79c58cdd-9574-48a5-970a-34bf391ebe78.pdf: robots.txt não permite: https://arquivos-site.institutoaocp.org.br/publicacoes/79c58cdd-9574-48a5-970a-34bf391ebe78.pdf",
+        "slug": null,
+        "campos": {},
+        "violacoes": []
+      },
+      {
+        "fonte": "aocp",
+        "id": "730",
+        "titulo": "IFG - Instituto Federal de Educação, Ciência e Tecnologia de Goiás - GO",
+        "situacao": "erro",
+        "detalhe": "ErroColeta: https://arquivos-site.institutoaocp.org.br/publicacoes/e4e80604-94fc-47ba-96cf-62248530644a.pdf: robots.txt não permite: https://arquivos-site.institutoaocp.org.br/publicacoes/e4e80604-94fc-47ba-96cf-62248530644a.pdf",
         "slug": null,
         "campos": {},
         "violacoes": []
@@ -181,8 +191,8 @@
     ]
   },
   "avulsos": {
-    "inicio": "2026-12-03T02:39:14-03:00",
-    "fim": "2026-12-03T02:41:05-03:00",
+    "inicio": "2026-12-03T17:58:42-03:00",
+    "fim": "2026-12-03T18:00:23-03:00",
     "erro_fonte": null,
     "contagem": {
       "publicado": 11,
@@ -394,8 +404,8 @@
     ]
   },
   "cebraspe": {
-    "inicio": "2026-12-03T02:29:36-03:00",
-    "fim": "2026-12-03T02:32:23-03:00",
+    "inicio": "2026-12-03T17:49:02-03:00",
+    "fim": "2026-12-03T17:51:49-03:00",
     "erro_fonte": null,
     "contagem": {
       "publicado": 7,
@@ -1195,8 +1205,8 @@
     ]
   },
   "fgv": {
-    "inicio": "2026-12-03T02:32:23-03:00",
-    "fim": "2026-12-03T02:38:35-03:00",
+    "inicio": "2026-12-03T17:51:50-03:00",
+    "fim": "2026-12-03T17:58:00-03:00",
     "erro_fonte": null,
     "contagem": {
       "fora_do_escopo": 25,
