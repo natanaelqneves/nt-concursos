@@ -37,7 +37,7 @@
       "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-retificado-cro-pr-1-retificacao.pdf",
       "url_final": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-retificado-cro-pr-1-retificacao.pdf",
       "sha256": "7d042a29d96a6cc2e3b856797f8e25229651f026a0686f12ae05c743b8fcc768",
-      "coletado_em": "2026-12-04T07:31:44-03:00",
+      "coletado_em": "2026-12-04T23:46:19-03:00",
       "fonte": "fgv",
       "publicado_em": "2026-11-30",
       "titulo": "Edital (retificado em 30/11/2026)"
@@ -48,7 +48,7 @@
       "url": "https://conhecimento.fgv.br/sites/default/files/concursos/1-retificacao_cro-pr.pdf",
       "url_final": "https://conhecimento.fgv.br/sites/default/files/concursos/1-retificacao_cro-pr.pdf",
       "sha256": "d934578f59998d02d9a0280a1e1ddf08d4073e26fb736ed4a8863b3442ab9313",
-      "coletado_em": "2026-12-04T07:31:46-03:00",
+      "coletado_em": "2026-12-04T23:46:21-03:00",
       "fonte": "fgv",
       "publicado_em": "2026-11-30",
       "titulo": "1ª Retificação"
@@ -85,5 +85,5 @@
     "url": "https://conhecimento.fgv.br/concursos/cropr",
     "data_dou": null
   },
-  "conferido_em": "2026-12-04T07:31:46-03:00"
+  "conferido_em": "2026-12-04T23:46:21-03:00"
 }
