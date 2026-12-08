@@ -1,23 +1,13 @@
 {
   "aocp": {
-    "inicio": "2026-12-08T04:05:46-03:00",
-    "fim": "2026-12-08T04:06:27-03:00",
+    "inicio": "2026-12-08T14:11:21-03:00",
+    "fim": "2026-12-08T14:12:01-03:00",
     "erro_fonte": null,
     "contagem": {
-      "fora_do_escopo": 9,
-      "erro": 9
+      "erro": 9,
+      "fora_do_escopo": 9
     },
     "registros": [
-      {
-        "fonte": "aocp",
-        "id": "729",
-        "titulo": "IFG - Instituto Federal de Educação, Ciência e Tecnologia de Goiás - GO",
-        "situacao": "fora_do_escopo",
-        "detalhe": "",
-        "slug": null,
-        "campos": {},
-        "violacoes": []
-      },
       {
         "fonte": "aocp",
         "id": "714",
@@ -44,6 +34,16 @@
         "titulo": "IFG - Instituto Federal de Educação, Ciência e Tecnologia de Goiás - GO",
         "situacao": "erro",
         "detalhe": "ErroColeta: https://arquivos-site.institutoaocp.org.br/publicacoes/e4e80604-94fc-47ba-96cf-62248530644a.pdf: robots.txt não permite: https://arquivos-site.institutoaocp.org.br/publicacoes/e4e80604-94fc-47ba-96cf-62248530644a.pdf",
+        "slug": null,
+        "campos": {},
+        "violacoes": []
+      },
+      {
+        "fonte": "aocp",
+        "id": "729",
+        "titulo": "IFG - Instituto Federal de Educação, Ciência e Tecnologia de Goiás - GO",
+        "situacao": "fora_do_escopo",
+        "detalhe": "",
         "slug": null,
         "campos": {},
         "violacoes": []
@@ -123,7 +123,7 @@
         "id": "717",
         "titulo": "IFPA - INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DO PARÁ",
         "situacao": "erro",
-        "detalhe": "ErroColeta: https://arquivos-site.institutoaocp.org.br/publicacoes/ce397631-6c6e-487d-b136-60b45c4a25df.pdf: robots.txt não permite: https://arquivos-site.institutoaocp.org.br/publicacoes/ce397631-6c6e-487d-b136-60b45c4a25df.pdf",
+        "detalhe": "ErroColeta: https://arquivos-site.institutoaocp.org.br/publicacoes/65bf5426-eef8-484e-83c2-13d4a1d49050.pdf: robots.txt não permite: https://arquivos-site.institutoaocp.org.br/publicacoes/65bf5426-eef8-484e-83c2-13d4a1d49050.pdf",
         "slug": null,
         "campos": {},
         "violacoes": []
@@ -143,7 +143,7 @@
         "id": "713",
         "titulo": "SECRETARIA DE ESTADO DA ADMINISTRAÇÃO DO ESTADO DO AMAPÁ - AP",
         "situacao": "erro",
-        "detalhe": "ErroColeta: https://arquivos-site.institutoaocp.org.br/publicacoes/415023ed-d21f-410a-978c-49ae1708992f.pdf: robots.txt não permite: https://arquivos-site.institutoaocp.org.br/publicacoes/415023ed-d21f-410a-978c-49ae1708992f.pdf",
+        "detalhe": "ErroColeta: https://arquivos-site.institutoaocp.org.br/publicacoes/a0848f2b-42ae-4d9b-a257-badd44d2c5ee.pdf: robots.txt não permite: https://arquivos-site.institutoaocp.org.br/publicacoes/a0848f2b-42ae-4d9b-a257-badd44d2c5ee.pdf",
         "slug": null,
         "campos": {},
         "violacoes": []
@@ -191,8 +191,8 @@
     ]
   },
   "avulsos": {
-    "inicio": "2026-12-08T04:06:27-03:00",
-    "fim": "2026-12-08T04:08:17-03:00",
+    "inicio": "2026-12-08T14:12:02-03:00",
+    "fim": "2026-12-08T14:13:59-03:00",
     "erro_fonte": null,
     "contagem": {
       "publicado": 11,
@@ -404,12 +404,12 @@
     ]
   },
   "cebraspe": {
-    "inicio": "2026-12-08T03:56:42-03:00",
-    "fim": "2026-12-08T03:59:29-03:00",
+    "inicio": "2026-12-08T14:02:18-03:00",
+    "fim": "2026-12-08T14:05:02-03:00",
     "erro_fonte": null,
     "contagem": {
       "publicado": 7,
-      "fora_do_escopo": 22,
+      "fora_do_escopo": 20,
       "encerrado": 27,
       "sem_edital": 8,
       "so_revisao": 7
@@ -482,26 +482,6 @@
         "titulo": "AGEPAR PR 26",
         "situacao": "encerrado",
         "detalhe": "outro/estadual/PR",
-        "slug": null,
-        "campos": {},
-        "violacoes": []
-      },
-      {
-        "fonte": "cebraspe",
-        "id": "AGSUS_26_ACOLHEDORA",
-        "titulo": "AGSUS 26 ACOLHEDORA",
-        "situacao": "fora_do_escopo",
-        "detalhe": "",
-        "slug": null,
-        "campos": {},
-        "violacoes": []
-      },
-      {
-        "fonte": "cebraspe",
-        "id": "AGSUS_26_RD",
-        "titulo": "AGSUS 26 RD ",
-        "situacao": "fora_do_escopo",
-        "detalhe": "",
         "slug": null,
         "campos": {},
         "violacoes": []
@@ -1205,8 +1185,8 @@
     ]
   },
   "fgv": {
-    "inicio": "2026-12-08T03:59:29-03:00",
-    "fim": "2026-12-08T04:05:46-03:00",
+    "inicio": "2026-12-08T14:05:02-03:00",
+    "fim": "2026-12-08T14:11:20-03:00",
     "erro_fonte": null,
     "contagem": {
       "fora_do_escopo": 25,
