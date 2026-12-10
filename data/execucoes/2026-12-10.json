@@ -1,7 +1,7 @@
 {
   "aocp": {
-    "inicio": "2026-12-10T06:15:42-03:00",
-    "fim": "2026-12-10T06:16:16-03:00",
+    "inicio": "2026-12-10T18:21:52-03:00",
+    "fim": "2026-12-10T18:22:27-03:00",
     "erro_fonte": null,
     "contagem": {
       "erro": 6,
@@ -161,8 +161,8 @@
     ]
   },
   "avulsos": {
-    "inicio": "2026-12-10T06:16:17-03:00",
-    "fim": "2026-12-10T06:17:59-03:00",
+    "inicio": "2026-12-10T18:22:27-03:00",
+    "fim": "2026-12-10T18:24:26-03:00",
     "erro_fonte": null,
     "contagem": {
       "publicado": 11,
@@ -374,8 +374,8 @@
     ]
   },
   "cebraspe": {
-    "inicio": "2026-12-10T06:07:18-03:00",
-    "fim": "2026-12-10T06:09:27-03:00",
+    "inicio": "2026-12-10T18:13:46-03:00",
+    "fim": "2026-12-10T18:15:55-03:00",
     "erro_fonte": null,
     "contagem": {
       "publicado": 7,
@@ -970,15 +970,15 @@
     ]
   },
   "fgv": {
-    "inicio": "2026-12-10T06:09:27-03:00",
-    "fim": "2026-12-10T06:15:42-03:00",
+    "inicio": "2026-12-10T18:15:55-03:00",
+    "fim": "2026-12-10T18:21:52-03:00",
     "erro_fonte": null,
     "contagem": {
       "fora_do_escopo": 25,
       "publicado": 7,
       "erro": 1,
-      "encerrado": 40,
-      "so_revisao": 23,
+      "encerrado": 41,
+      "so_revisao": 22,
       "sem_edital": 7
     },
     "registros": [
@@ -1125,17 +1125,11 @@
         "fonte": "fgv",
         "id": "tjrsjuiz26",
         "titulo": "Concurso Público para o Tribunal de Justiça do Estado do Rio Grande do Sul - Juiz Substituto",
-        "situacao": "so_revisao",
+        "situacao": "encerrado",
         "detalhe": "tribunal/estadual/RS",
-        "slug": "tj-rs-2026-juiz-substituto",
-        "campos": {
-          "prazos.isencao": "verificado",
-          "prazos.inscricao": "verificado",
-          "etapas.0": "revisao"
-        },
-        "violacoes": [
-          "G7 etapas.0: retificação posterior pode mudar esta etapa"
-        ]
+        "slug": null,
+        "campos": {},
+        "violacoes": []
       },
       {
         "fonte": "fgv",
