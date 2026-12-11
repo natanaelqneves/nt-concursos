@@ -1,19 +1,19 @@
 {
   "aocp": {
-    "inicio": "2026-12-11T07:51:20-03:00",
-    "fim": "2026-12-11T07:51:54-03:00",
+    "inicio": "2026-12-11T19:26:07-03:00",
+    "fim": "2026-12-11T19:26:44-03:00",
     "erro_fonte": null,
     "contagem": {
-      "erro": 6,
-      "fora_do_escopo": 9
+      "fora_do_escopo": 10,
+      "erro": 6
     },
     "registros": [
       {
         "fonte": "aocp",
-        "id": "714",
-        "titulo": "PMPE - POLÍCIA MILITAR DE PERNAMBUCO",
-        "situacao": "erro",
-        "detalhe": "ErroColeta: https://arquivos-site.institutoaocp.org.br/publicacoes/2900b54e-fae0-462e-8a77-58784523dfa0.pdf: robots.txt não permite: https://arquivos-site.institutoaocp.org.br/publicacoes/2900b54e-fae0-462e-8a77-58784523dfa0.pdf",
+        "id": "725",
+        "titulo": "PREFEITURA MUNICIPAL DE SÃO JOSÉ DOS PINHAIS - PR",
+        "situacao": "fora_do_escopo",
+        "detalhe": "",
         "slug": null,
         "campos": {},
         "violacoes": []
@@ -140,10 +140,20 @@
       },
       {
         "fonte": "aocp",
+        "id": "714",
+        "titulo": "PMPE - POLÍCIA MILITAR DE PERNAMBUCO",
+        "situacao": "erro",
+        "detalhe": "ErroColeta: https://arquivos-site.institutoaocp.org.br/publicacoes/2900b54e-fae0-462e-8a77-58784523dfa0.pdf: robots.txt não permite: https://arquivos-site.institutoaocp.org.br/publicacoes/2900b54e-fae0-462e-8a77-58784523dfa0.pdf",
+        "slug": null,
+        "campos": {},
+        "violacoes": []
+      },
+      {
+        "fonte": "aocp",
         "id": "713",
         "titulo": "SECRETARIA DE ESTADO DA ADMINISTRAÇÃO DO ESTADO DO AMAPÁ - AP",
         "situacao": "erro",
-        "detalhe": "ErroColeta: https://arquivos-site.institutoaocp.org.br/publicacoes/a0848f2b-42ae-4d9b-a257-badd44d2c5ee.pdf: robots.txt não permite: https://arquivos-site.institutoaocp.org.br/publicacoes/a0848f2b-42ae-4d9b-a257-badd44d2c5ee.pdf",
+        "detalhe": "ErroColeta: https://arquivos-site.institutoaocp.org.br/publicacoes/344b6d68-22ee-440d-9eab-240755309c64.pdf: robots.txt não permite: https://arquivos-site.institutoaocp.org.br/publicacoes/344b6d68-22ee-440d-9eab-240755309c64.pdf",
         "slug": null,
         "campos": {},
         "violacoes": []
@@ -161,8 +171,8 @@
     ]
   },
   "avulsos": {
-    "inicio": "2026-12-11T07:51:55-03:00",
-    "fim": "2026-12-11T07:53:49-03:00",
+    "inicio": "2026-12-11T19:26:44-03:00",
+    "fim": "2026-12-11T19:28:46-03:00",
     "erro_fonte": null,
     "contagem": {
       "publicado": 11,
@@ -374,13 +384,13 @@
     ]
   },
   "cebraspe": {
-    "inicio": "2026-12-11T07:43:15-03:00",
-    "fim": "2026-12-11T07:45:24-03:00",
+    "inicio": "2026-12-11T19:17:56-03:00",
+    "fim": "2026-12-11T19:20:08-03:00",
     "erro_fonte": null,
     "contagem": {
       "publicado": 7,
       "fora_do_escopo": 15,
-      "encerrado": 21,
+      "encerrado": 22,
       "sem_edital": 5,
       "so_revisao": 4
     },
@@ -472,6 +482,16 @@
         "titulo": "ALPREV 26",
         "situacao": "fora_do_escopo",
         "detalhe": "",
+        "slug": null,
+        "campos": {},
+        "violacoes": []
+      },
+      {
+        "fonte": "cebraspe",
+        "id": "ANM_24",
+        "titulo": "ANM 24",
+        "situacao": "encerrado",
+        "detalhe": "executivo/federal/BR",
         "slug": null,
         "campos": {},
         "violacoes": []
@@ -970,8 +990,8 @@
     ]
   },
   "fgv": {
-    "inicio": "2026-12-11T07:45:24-03:00",
-    "fim": "2026-12-11T07:51:19-03:00",
+    "inicio": "2026-12-11T19:20:09-03:00",
+    "fim": "2026-12-11T19:26:06-03:00",
     "erro_fonte": null,
     "contagem": {
       "fora_do_escopo": 25,
