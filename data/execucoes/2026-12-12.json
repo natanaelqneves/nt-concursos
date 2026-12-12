@@ -1,7 +1,7 @@
 {
   "aocp": {
-    "inicio": "2026-12-12T07:58:54-03:00",
-    "fim": "2026-12-12T07:59:30-03:00",
+    "inicio": "2026-12-12T18:06:54-03:00",
+    "fim": "2026-12-12T18:07:30-03:00",
     "erro_fonte": null,
     "contagem": {
       "fora_do_escopo": 10,
@@ -171,8 +171,8 @@
     ]
   },
   "avulsos": {
-    "inicio": "2026-12-12T07:59:30-03:00",
-    "fim": "2026-12-12T08:01:27-03:00",
+    "inicio": "2026-12-12T18:07:30-03:00",
+    "fim": "2026-12-12T18:09:16-03:00",
     "erro_fonte": null,
     "contagem": {
       "publicado": 11,
@@ -384,8 +384,8 @@
     ]
   },
   "cebraspe": {
-    "inicio": "2026-12-12T07:50:42-03:00",
-    "fim": "2026-12-12T07:52:53-03:00",
+    "inicio": "2026-12-12T17:58:51-03:00",
+    "fim": "2026-12-12T18:01:02-03:00",
     "erro_fonte": null,
     "contagem": {
       "publicado": 7,
@@ -990,14 +990,14 @@
     ]
   },
   "fgv": {
-    "inicio": "2026-12-12T07:52:53-03:00",
-    "fim": "2026-12-12T07:58:53-03:00",
+    "inicio": "2026-12-12T18:01:02-03:00",
+    "fim": "2026-12-12T18:06:53-03:00",
     "erro_fonte": null,
     "contagem": {
       "fora_do_escopo": 25,
       "publicado": 7,
-      "erro": 2,
-      "encerrado": 40,
+      "erro": 1,
+      "encerrado": 41,
       "so_revisao": 22,
       "sem_edital": 7
     },
@@ -1117,8 +1117,8 @@
         "fonte": "fgv",
         "id": "seplagrj",
         "titulo": "Concurso Público para Secretaria de Planejamento e Gestão do Estado do Rio de Janeiro – SEPLAG/RJ",
-        "situacao": "erro",
-        "detalhe": "NaoEhPdf: edital não é PDF: https://conhecimento.fgv.br/sites/default/files/concursos/edital-concurso-seplag-09.09.2026.pdf",
+        "situacao": "encerrado",
+        "detalhe": "executivo/estadual/RJ",
         "slug": null,
         "campos": {},
         "violacoes": []
