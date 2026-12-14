@@ -1,11 +1,11 @@
 {
   "aocp": {
-    "inicio": "2026-12-14T06:23:58-03:00",
-    "fim": "2026-12-14T06:24:35-03:00",
+    "inicio": "2026-12-14T20:19:57-03:00",
+    "fim": "2026-12-14T20:20:36-03:00",
     "erro_fonte": null,
     "contagem": {
-      "fora_do_escopo": 10,
-      "erro": 6
+      "fora_do_escopo": 9,
+      "erro": 8
     },
     "registros": [
       {
@@ -30,6 +30,26 @@
       },
       {
         "fonte": "aocp",
+        "id": "732",
+        "titulo": "IFF - INSTITUTO FEDERAL FLUMINENSE",
+        "situacao": "erro",
+        "detalhe": "ErroColeta: https://arquivos-site.institutoaocp.org.br/publicacoes/829460fe-d200-4218-8c64-ccad77a11f2f.pdf: robots.txt não permite: https://arquivos-site.institutoaocp.org.br/publicacoes/829460fe-d200-4218-8c64-ccad77a11f2f.pdf",
+        "slug": null,
+        "campos": {},
+        "violacoes": []
+      },
+      {
+        "fonte": "aocp",
+        "id": "731",
+        "titulo": "IFF - INSTITUTO FEDERAL FLUMINENSE",
+        "situacao": "erro",
+        "detalhe": "ErroColeta: https://arquivos-site.institutoaocp.org.br/publicacoes/f3490dd0-e410-42f6-b896-579e42cbe369.pdf: robots.txt não permite: https://arquivos-site.institutoaocp.org.br/publicacoes/f3490dd0-e410-42f6-b896-579e42cbe369.pdf",
+        "slug": null,
+        "campos": {},
+        "violacoes": []
+      },
+      {
+        "fonte": "aocp",
         "id": "730",
         "titulo": "IFG - Instituto Federal de Educação, Ciência e Tecnologia de Goiás - GO",
         "situacao": "erro",
@@ -42,16 +62,6 @@
         "fonte": "aocp",
         "id": "729",
         "titulo": "IFG - Instituto Federal de Educação, Ciência e Tecnologia de Goiás - GO",
-        "situacao": "fora_do_escopo",
-        "detalhe": "",
-        "slug": null,
-        "campos": {},
-        "violacoes": []
-      },
-      {
-        "fonte": "aocp",
-        "id": "727",
-        "titulo": "HU BRASIL - EMPRESA BRASILEIRA DE SERVIÇOS HOSPITALARES",
         "situacao": "fora_do_escopo",
         "detalhe": "",
         "slug": null,
@@ -171,8 +181,8 @@
     ]
   },
   "avulsos": {
-    "inicio": "2026-12-14T06:24:36-03:00",
-    "fim": "2026-12-14T06:26:27-03:00",
+    "inicio": "2026-12-14T20:20:36-03:00",
+    "fim": "2026-12-14T20:22:16-03:00",
     "erro_fonte": null,
     "contagem": {
       "publicado": 11,
@@ -384,17 +394,27 @@
     ]
   },
   "cebraspe": {
-    "inicio": "2026-12-14T06:15:36-03:00",
-    "fim": "2026-12-14T06:18:00-03:00",
+    "inicio": "2026-12-14T20:11:50-03:00",
+    "fim": "2026-12-14T20:14:06-03:00",
     "erro_fonte": null,
     "contagem": {
+      "fora_do_escopo": 16,
       "publicado": 7,
-      "fora_do_escopo": 15,
       "encerrado": 22,
-      "sem_edital": 5,
+      "sem_edital": 7,
       "so_revisao": 4
     },
     "registros": [
+      {
+        "fonte": "cebraspe",
+        "id": "AGSUS_26_SNF",
+        "titulo": "AGSUS 26 SNF",
+        "situacao": "fora_do_escopo",
+        "detalhe": "",
+        "slug": null,
+        "campos": {},
+        "violacoes": []
+      },
       {
         "fonte": "cebraspe",
         "id": "DPE_RN_26_DEFENSOR",
@@ -488,9 +508,29 @@
       },
       {
         "fonte": "cebraspe",
+        "id": "ANEEL_25_CF",
+        "titulo": "ANEEL 25 CF",
+        "situacao": "sem_edital",
+        "detalhe": "executivo/federal/BR",
+        "slug": null,
+        "campos": {},
+        "violacoes": []
+      },
+      {
+        "fonte": "cebraspe",
         "id": "ANM_24",
         "titulo": "ANM 24",
         "situacao": "encerrado",
+        "detalhe": "executivo/federal/BR",
+        "slug": null,
+        "campos": {},
+        "violacoes": []
+      },
+      {
+        "fonte": "cebraspe",
+        "id": "ANS_25_CF",
+        "titulo": "ANS 25 CF",
+        "situacao": "sem_edital",
         "detalhe": "executivo/federal/BR",
         "slug": null,
         "campos": {},
@@ -990,8 +1030,8 @@
     ]
   },
   "fgv": {
-    "inicio": "2026-12-14T06:18:00-03:00",
-    "fim": "2026-12-14T06:23:58-03:00",
+    "inicio": "2026-12-14T20:14:07-03:00",
+    "fim": "2026-12-14T20:19:57-03:00",
     "erro_fonte": null,
     "contagem": {
       "fora_do_escopo": 25,
