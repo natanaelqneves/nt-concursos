@@ -1,11 +1,11 @@
 {
   "aocp": {
-    "inicio": "2026-12-16T06:31:37-03:00",
-    "fim": "2026-12-16T06:32:15-03:00",
+    "inicio": "2026-12-16T13:23:47-03:00",
+    "fim": "2026-12-16T13:24:24-03:00",
     "erro_fonte": null,
     "contagem": {
       "erro": 8,
-      "fora_do_escopo": 9
+      "fora_do_escopo": 8
     },
     "registros": [
       {
@@ -53,17 +53,7 @@
         "id": "730",
         "titulo": "IFG - Instituto Federal de Educação, Ciência e Tecnologia de Goiás - GO",
         "situacao": "erro",
-        "detalhe": "ErroColeta: https://arquivos-site.institutoaocp.org.br/publicacoes/e4e80604-94fc-47ba-96cf-62248530644a.pdf: robots.txt não permite: https://arquivos-site.institutoaocp.org.br/publicacoes/e4e80604-94fc-47ba-96cf-62248530644a.pdf",
-        "slug": null,
-        "campos": {},
-        "violacoes": []
-      },
-      {
-        "fonte": "aocp",
-        "id": "729",
-        "titulo": "IFG - Instituto Federal de Educação, Ciência e Tecnologia de Goiás - GO",
-        "situacao": "fora_do_escopo",
-        "detalhe": "",
+        "detalhe": "ErroColeta: https://arquivos-site.institutoaocp.org.br/publicacoes/7ec33494-04e2-4935-a04c-91e7f587e354.pdf: robots.txt não permite: https://arquivos-site.institutoaocp.org.br/publicacoes/7ec33494-04e2-4935-a04c-91e7f587e354.pdf",
         "slug": null,
         "campos": {},
         "violacoes": []
@@ -181,8 +171,8 @@
     ]
   },
   "avulsos": {
-    "inicio": "2026-12-16T06:32:15-03:00",
-    "fim": "2026-12-16T06:35:57-03:00",
+    "inicio": "2026-12-16T13:24:24-03:00",
+    "fim": "2026-12-16T13:26:12-03:00",
     "erro_fonte": null,
     "contagem": {
       "publicado": 11,
@@ -394,12 +384,12 @@
     ]
   },
   "cebraspe": {
-    "inicio": "2026-12-16T06:23:23-03:00",
-    "fim": "2026-12-16T06:25:41-03:00",
+    "inicio": "2026-12-16T13:15:09-03:00",
+    "fim": "2026-12-16T13:17:29-03:00",
     "erro_fonte": null,
     "contagem": {
       "fora_do_escopo": 16,
-      "publicado": 7,
+      "publicado": 8,
       "encerrado": 22,
       "sem_edital": 7,
       "so_revisao": 4
@@ -413,6 +403,19 @@
         "detalhe": "",
         "slug": null,
         "campos": {},
+        "violacoes": []
+      },
+      {
+        "fonte": "cebraspe",
+        "id": "SES_DF_26_ESPECIALISTA",
+        "titulo": "SES DF 26 ESPECIALISTA",
+        "situacao": "publicado",
+        "detalhe": "saude/estadual/DF",
+        "slug": "ses-df-2026-especialista",
+        "campos": {
+          "prazos.isencao": "verificado",
+          "prazos.inscricao": "verificado"
+        },
         "violacoes": []
       },
       {
@@ -1030,11 +1033,11 @@
     ]
   },
   "fgv": {
-    "inicio": "2026-12-16T06:25:41-03:00",
-    "fim": "2026-12-16T06:31:36-03:00",
+    "inicio": "2026-12-16T13:17:30-03:00",
+    "fim": "2026-12-16T13:23:47-03:00",
     "erro_fonte": null,
     "contagem": {
-      "fora_do_escopo": 25,
+      "fora_do_escopo": 26,
       "publicado": 7,
       "erro": 1,
       "encerrado": 41,
@@ -1046,6 +1049,16 @@
         "fonte": "fgv",
         "id": "prefeiturademacae24",
         "titulo": "Concurso Público para a Prefeitura de Macaé",
+        "situacao": "fora_do_escopo",
+        "detalhe": "",
+        "slug": null,
+        "campos": {},
+        "violacoes": []
+      },
+      {
+        "fonte": "fgv",
+        "id": "prefparintins",
+        "titulo": "Concurso Público para Prefeitura Municipal de Parintins",
         "situacao": "fora_do_escopo",
         "detalhe": "",
         "slug": null,
