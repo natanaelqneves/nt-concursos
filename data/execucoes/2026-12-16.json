@@ -1,7 +1,7 @@
 {
   "aocp": {
-    "inicio": "2026-12-16T13:23:47-03:00",
-    "fim": "2026-12-16T13:24:24-03:00",
+    "inicio": "2026-12-16T22:47:48-03:00",
+    "fim": "2026-12-16T22:48:25-03:00",
     "erro_fonte": null,
     "contagem": {
       "erro": 8,
@@ -153,7 +153,7 @@
         "id": "713",
         "titulo": "SECRETARIA DE ESTADO DA ADMINISTRAÇÃO DO ESTADO DO AMAPÁ - AP",
         "situacao": "erro",
-        "detalhe": "ErroColeta: https://arquivos-site.institutoaocp.org.br/publicacoes/344b6d68-22ee-440d-9eab-240755309c64.pdf: robots.txt não permite: https://arquivos-site.institutoaocp.org.br/publicacoes/344b6d68-22ee-440d-9eab-240755309c64.pdf",
+        "detalhe": "ErroColeta: https://arquivos-site.institutoaocp.org.br/publicacoes/90d9a9d7-e034-413c-828d-abe4d82489fb.pdf: robots.txt não permite: https://arquivos-site.institutoaocp.org.br/publicacoes/90d9a9d7-e034-413c-828d-abe4d82489fb.pdf",
         "slug": null,
         "campos": {},
         "violacoes": []
@@ -171,8 +171,8 @@
     ]
   },
   "avulsos": {
-    "inicio": "2026-12-16T13:24:24-03:00",
-    "fim": "2026-12-16T13:26:12-03:00",
+    "inicio": "2026-12-16T22:48:25-03:00",
+    "fim": "2026-12-16T22:50:06-03:00",
     "erro_fonte": null,
     "contagem": {
       "publicado": 11,
@@ -384,8 +384,8 @@
     ]
   },
   "cebraspe": {
-    "inicio": "2026-12-16T13:15:09-03:00",
-    "fim": "2026-12-16T13:17:29-03:00",
+    "inicio": "2026-12-16T22:39:33-03:00",
+    "fim": "2026-12-16T22:41:56-03:00",
     "erro_fonte": null,
     "contagem": {
       "fora_do_escopo": 16,
@@ -1033,8 +1033,8 @@
     ]
   },
   "fgv": {
-    "inicio": "2026-12-16T13:17:30-03:00",
-    "fim": "2026-12-16T13:23:47-03:00",
+    "inicio": "2026-12-16T22:41:57-03:00",
+    "fim": "2026-12-16T22:47:48-03:00",
     "erro_fonte": null,
     "contagem": {
       "fora_do_escopo": 26,
