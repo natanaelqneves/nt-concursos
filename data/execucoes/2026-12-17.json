@@ -1,13 +1,23 @@
 {
   "aocp": {
-    "inicio": "2026-12-17T09:00:58-03:00",
-    "fim": "2026-12-17T09:01:35-03:00",
+    "inicio": "2026-12-17T21:08:54-03:00",
+    "fim": "2026-12-17T21:09:31-03:00",
     "erro_fonte": null,
     "contagem": {
       "erro": 8,
       "fora_do_escopo": 8
     },
     "registros": [
+      {
+        "fonte": "aocp",
+        "id": "730",
+        "titulo": "IFG - Instituto Federal de Educação, Ciência e Tecnologia de Goiás - GO",
+        "situacao": "erro",
+        "detalhe": "ErroColeta: https://arquivos-site.institutoaocp.org.br/publicacoes/7ec33494-04e2-4935-a04c-91e7f587e354.pdf: robots.txt não permite: https://arquivos-site.institutoaocp.org.br/publicacoes/7ec33494-04e2-4935-a04c-91e7f587e354.pdf",
+        "slug": null,
+        "campos": {},
+        "violacoes": []
+      },
       {
         "fonte": "aocp",
         "id": "732",
@@ -44,16 +54,6 @@
         "titulo": "IFG - Instituto Federal de Educação, Ciência e Tecnologia de Goiás - GO",
         "situacao": "erro",
         "detalhe": "ErroColeta: https://arquivos-site.institutoaocp.org.br/publicacoes/79c58cdd-9574-48a5-970a-34bf391ebe78.pdf: robots.txt não permite: https://arquivos-site.institutoaocp.org.br/publicacoes/79c58cdd-9574-48a5-970a-34bf391ebe78.pdf",
-        "slug": null,
-        "campos": {},
-        "violacoes": []
-      },
-      {
-        "fonte": "aocp",
-        "id": "730",
-        "titulo": "IFG - Instituto Federal de Educação, Ciência e Tecnologia de Goiás - GO",
-        "situacao": "erro",
-        "detalhe": "ErroColeta: https://arquivos-site.institutoaocp.org.br/publicacoes/7ec33494-04e2-4935-a04c-91e7f587e354.pdf: robots.txt não permite: https://arquivos-site.institutoaocp.org.br/publicacoes/7ec33494-04e2-4935-a04c-91e7f587e354.pdf",
         "slug": null,
         "campos": {},
         "violacoes": []
@@ -123,7 +123,7 @@
         "id": "717",
         "titulo": "IFPA - INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DO PARÁ",
         "situacao": "erro",
-        "detalhe": "ErroColeta: https://arquivos-site.institutoaocp.org.br/publicacoes/65bf5426-eef8-484e-83c2-13d4a1d49050.pdf: robots.txt não permite: https://arquivos-site.institutoaocp.org.br/publicacoes/65bf5426-eef8-484e-83c2-13d4a1d49050.pdf",
+        "detalhe": "ErroColeta: https://arquivos-site.institutoaocp.org.br/publicacoes/1825c0b9-046a-4cf1-932b-404dddedd8c8.pdf: robots.txt não permite: https://arquivos-site.institutoaocp.org.br/publicacoes/1825c0b9-046a-4cf1-932b-404dddedd8c8.pdf",
         "slug": null,
         "campos": {},
         "violacoes": []
@@ -171,8 +171,8 @@
     ]
   },
   "avulsos": {
-    "inicio": "2026-12-17T09:01:36-03:00",
-    "fim": "2026-12-17T09:03:16-03:00",
+    "inicio": "2026-12-17T21:09:31-03:00",
+    "fim": "2026-12-17T21:11:27-03:00",
     "erro_fonte": null,
     "contagem": {
       "publicado": 11,
@@ -384,8 +384,8 @@
     ]
   },
   "cebraspe": {
-    "inicio": "2026-12-17T08:52:33-03:00",
-    "fim": "2026-12-17T08:55:00-03:00",
+    "inicio": "2026-12-17T21:00:27-03:00",
+    "fim": "2026-12-17T21:02:55-03:00",
     "erro_fonte": null,
     "contagem": {
       "fora_do_escopo": 16,
@@ -1033,8 +1033,8 @@
     ]
   },
   "fgv": {
-    "inicio": "2026-12-17T08:55:00-03:00",
-    "fim": "2026-12-17T09:00:58-03:00",
+    "inicio": "2026-12-17T21:02:56-03:00",
+    "fim": "2026-12-17T21:08:54-03:00",
     "erro_fonte": null,
     "contagem": {
       "fora_do_escopo": 26,
