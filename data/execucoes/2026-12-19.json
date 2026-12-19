@@ -1,14 +1,129 @@
 {
   "aocp": {
-    "inicio": "2026-12-19T08:06:09-03:00",
-    "fim": "2026-12-19T08:08:12-03:00",
+    "inicio": "2026-12-19T20:47:03-03:00",
+    "fim": "2026-12-19T20:48:10-03:00",
     "erro_fonte": null,
-    "contagem": {},
-    "registros": []
+    "contagem": {
+      "erro": 7,
+      "sem_edital": 1,
+      "fora_do_escopo": 3
+    },
+    "registros": [
+      {
+        "fonte": "aocp",
+        "id": "730",
+        "titulo": "IFG - Instituto Federal de Educação, Ciência e Tecnologia de Goiás - GO",
+        "situacao": "erro",
+        "detalhe": "ErroColeta: https://arquivos-site.institutoaocp.org.br/publicacoes/7ec33494-04e2-4935-a04c-91e7f587e354.pdf: robots.txt não permite: https://arquivos-site.institutoaocp.org.br/publicacoes/7ec33494-04e2-4935-a04c-91e7f587e354.pdf",
+        "slug": null,
+        "campos": {},
+        "violacoes": []
+      },
+      {
+        "fonte": "aocp",
+        "id": "732",
+        "titulo": "IFF - INSTITUTO FEDERAL FLUMINENSE",
+        "situacao": "erro",
+        "detalhe": "ErroColeta: https://arquivos-site.institutoaocp.org.br/publicacoes/829460fe-d200-4218-8c64-ccad77a11f2f.pdf: robots.txt não permite: https://arquivos-site.institutoaocp.org.br/publicacoes/829460fe-d200-4218-8c64-ccad77a11f2f.pdf",
+        "slug": null,
+        "campos": {},
+        "violacoes": []
+      },
+      {
+        "fonte": "aocp",
+        "id": "731",
+        "titulo": "IFF - INSTITUTO FEDERAL FLUMINENSE",
+        "situacao": "sem_edital",
+        "detalhe": "educacao/federal/BR",
+        "slug": null,
+        "campos": {},
+        "violacoes": []
+      },
+      {
+        "fonte": "aocp",
+        "id": "725",
+        "titulo": "PREFEITURA MUNICIPAL DE SÃO JOSÉ DOS PINHAIS - PR",
+        "situacao": "fora_do_escopo",
+        "detalhe": "",
+        "slug": null,
+        "campos": {},
+        "violacoes": []
+      },
+      {
+        "fonte": "aocp",
+        "id": "724",
+        "titulo": "IFG - Instituto Federal de Educação, Ciência e Tecnologia de Goiás - GO",
+        "situacao": "erro",
+        "detalhe": "ErroColeta: https://arquivos-site.institutoaocp.org.br/publicacoes/79c58cdd-9574-48a5-970a-34bf391ebe78.pdf: robots.txt não permite: https://arquivos-site.institutoaocp.org.br/publicacoes/79c58cdd-9574-48a5-970a-34bf391ebe78.pdf",
+        "slug": null,
+        "campos": {},
+        "violacoes": []
+      },
+      {
+        "fonte": "aocp",
+        "id": "720",
+        "titulo": "IPSM - Instituto de Previdência do Servidor Municipal",
+        "situacao": "fora_do_escopo",
+        "detalhe": "",
+        "slug": null,
+        "campos": {},
+        "violacoes": []
+      },
+      {
+        "fonte": "aocp",
+        "id": "717",
+        "titulo": "IFPA - INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DO PARÁ",
+        "situacao": "erro",
+        "detalhe": "ErroColeta: https://arquivos-site.institutoaocp.org.br/publicacoes/1825c0b9-046a-4cf1-932b-404dddedd8c8.pdf: robots.txt não permite: https://arquivos-site.institutoaocp.org.br/publicacoes/1825c0b9-046a-4cf1-932b-404dddedd8c8.pdf",
+        "slug": null,
+        "campos": {},
+        "violacoes": []
+      },
+      {
+        "fonte": "aocp",
+        "id": "715",
+        "titulo": "CBMPE - CORPO DE BOMBEIROS MILITAR DE PERNAMBUCO",
+        "situacao": "erro",
+        "detalhe": "ErroColeta: https://arquivos-site.institutoaocp.org.br/publicacoes/af766320-b99c-4c1b-b803-12351ce250ed.pdf: robots.txt não permite: https://arquivos-site.institutoaocp.org.br/publicacoes/af766320-b99c-4c1b-b803-12351ce250ed.pdf",
+        "slug": null,
+        "campos": {},
+        "violacoes": []
+      },
+      {
+        "fonte": "aocp",
+        "id": "714",
+        "titulo": "PMPE - POLÍCIA MILITAR DE PERNAMBUCO",
+        "situacao": "erro",
+        "detalhe": "ErroColeta: https://arquivos-site.institutoaocp.org.br/publicacoes/2900b54e-fae0-462e-8a77-58784523dfa0.pdf: robots.txt não permite: https://arquivos-site.institutoaocp.org.br/publicacoes/2900b54e-fae0-462e-8a77-58784523dfa0.pdf",
+        "slug": null,
+        "campos": {},
+        "violacoes": []
+      },
+      {
+        "fonte": "aocp",
+        "id": "713",
+        "titulo": "SECRETARIA DE ESTADO DA ADMINISTRAÇÃO DO ESTADO DO AMAPÁ - AP",
+        "situacao": "erro",
+        "detalhe": "ErroColeta: https://arquivos-site.institutoaocp.org.br/publicacoes/3c16dc2e-219a-41dd-b403-39d33b627b2b.pdf: robots.txt não permite: https://arquivos-site.institutoaocp.org.br/publicacoes/3c16dc2e-219a-41dd-b403-39d33b627b2b.pdf",
+        "slug": null,
+        "campos": {},
+        "violacoes": []
+      },
+      {
+        "fonte": "aocp",
+        "id": "693",
+        "titulo": "CBMERJ - CORPO DE BOMBEIROS MILITAR DO ESTADO DO RIO DE JANEIRO",
+        "situacao": "fora_do_escopo",
+        "detalhe": "",
+        "slug": null,
+        "campos": {},
+        "violacoes": []
+      }
+    ]
   },
   "avulsos": {
-    "inicio": "2026-12-19T08:08:12-03:00",
-    "fim": "2026-12-19T08:10:09-03:00",
+    "inicio": "2026-12-19T20:48:10-03:00",
+    "fim": "2026-12-19T20:49:56-03:00",
     "erro_fonte": null,
     "contagem": {
       "publicado": 11,
@@ -220,8 +335,8 @@
     ]
   },
   "cebraspe": {
-    "inicio": "2026-12-19T07:57:27-03:00",
-    "fim": "2026-12-19T08:00:02-03:00",
+    "inicio": "2026-12-19T20:38:34-03:00",
+    "fim": "2026-12-19T20:41:07-03:00",
     "erro_fonte": null,
     "contagem": {
       "fora_do_escopo": 16,
@@ -908,8 +1023,8 @@
     ]
   },
   "fgv": {
-    "inicio": "2026-12-19T08:00:02-03:00",
-    "fim": "2026-12-19T08:06:09-03:00",
+    "inicio": "2026-12-19T20:41:07-03:00",
+    "fim": "2026-12-19T20:47:02-03:00",
     "erro_fonte": null,
     "contagem": {
       "fora_do_escopo": 26,
