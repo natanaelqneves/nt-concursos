@@ -1,11 +1,11 @@
 {
   "aocp": {
-    "inicio": "2026-12-18T08:41:52-03:00",
-    "fim": "2026-12-18T08:42:29-03:00",
+    "inicio": "2026-12-18T21:08:21-03:00",
+    "fim": "2026-12-18T21:08:48-03:00",
     "erro_fonte": null,
     "contagem": {
       "erro": 8,
-      "fora_do_escopo": 8
+      "fora_do_escopo": 3
     },
     "registros": [
       {
@@ -60,58 +60,8 @@
       },
       {
         "fonte": "aocp",
-        "id": "723",
-        "titulo": "PREFEITURA MUNICIPAL DE CURITIBA",
-        "situacao": "fora_do_escopo",
-        "detalhe": "",
-        "slug": null,
-        "campos": {},
-        "violacoes": []
-      },
-      {
-        "fonte": "aocp",
-        "id": "722",
-        "titulo": "PREFEITURA MUNICIPAL DE CURITIBA",
-        "situacao": "fora_do_escopo",
-        "detalhe": "",
-        "slug": null,
-        "campos": {},
-        "violacoes": []
-      },
-      {
-        "fonte": "aocp",
-        "id": "721",
-        "titulo": "PREFEITURA MUNICIPAL DE CURITIBA",
-        "situacao": "fora_do_escopo",
-        "detalhe": "",
-        "slug": null,
-        "campos": {},
-        "violacoes": []
-      },
-      {
-        "fonte": "aocp",
         "id": "720",
         "titulo": "IPSM - Instituto de Previdência do Servidor Municipal",
-        "situacao": "fora_do_escopo",
-        "detalhe": "",
-        "slug": null,
-        "campos": {},
-        "violacoes": []
-      },
-      {
-        "fonte": "aocp",
-        "id": "719",
-        "titulo": "PREFEITURA MUNICIPAL DE CURITIBA",
-        "situacao": "fora_do_escopo",
-        "detalhe": "",
-        "slug": null,
-        "campos": {},
-        "violacoes": []
-      },
-      {
-        "fonte": "aocp",
-        "id": "718",
-        "titulo": "PREFEITURA MUNICIPAL DE CURITIBA",
         "situacao": "fora_do_escopo",
         "detalhe": "",
         "slug": null,
@@ -153,7 +103,7 @@
         "id": "713",
         "titulo": "SECRETARIA DE ESTADO DA ADMINISTRAÇÃO DO ESTADO DO AMAPÁ - AP",
         "situacao": "erro",
-        "detalhe": "ErroColeta: https://arquivos-site.institutoaocp.org.br/publicacoes/90d9a9d7-e034-413c-828d-abe4d82489fb.pdf: robots.txt não permite: https://arquivos-site.institutoaocp.org.br/publicacoes/90d9a9d7-e034-413c-828d-abe4d82489fb.pdf",
+        "detalhe": "ErroColeta: https://arquivos-site.institutoaocp.org.br/publicacoes/d7d326a2-6a67-452f-9e07-dd88a6f77b12.pdf: robots.txt não permite: https://arquivos-site.institutoaocp.org.br/publicacoes/d7d326a2-6a67-452f-9e07-dd88a6f77b12.pdf",
         "slug": null,
         "campos": {},
         "violacoes": []
@@ -171,8 +121,8 @@
     ]
   },
   "avulsos": {
-    "inicio": "2026-12-18T08:42:29-03:00",
-    "fim": "2026-12-18T08:44:10-03:00",
+    "inicio": "2026-12-18T21:08:48-03:00",
+    "fim": "2026-12-18T21:10:27-03:00",
     "erro_fonte": null,
     "contagem": {
       "publicado": 11,
@@ -384,15 +334,15 @@
     ]
   },
   "cebraspe": {
-    "inicio": "2026-12-18T08:33:34-03:00",
-    "fim": "2026-12-18T08:36:01-03:00",
+    "inicio": "2026-12-18T20:59:53-03:00",
+    "fim": "2026-12-18T21:02:25-03:00",
     "erro_fonte": null,
     "contagem": {
       "fora_do_escopo": 16,
+      "so_revisao": 7,
       "publicado": 8,
       "encerrado": 22,
-      "sem_edital": 7,
-      "so_revisao": 4
+      "sem_edital": 7
     },
     "registros": [
       {
@@ -403,6 +353,45 @@
         "detalhe": "",
         "slug": null,
         "campos": {},
+        "violacoes": []
+      },
+      {
+        "fonte": "cebraspe",
+        "id": "PC_TO_26_DELEGADO",
+        "titulo": "PC TO 26 DELEGADO",
+        "situacao": "so_revisao",
+        "detalhe": "seguranca/estadual/TO",
+        "slug": "pc-to-2026-delegado",
+        "campos": {
+          "prazos.isencao": "ausente",
+          "prazos.inscricao": "ausente"
+        },
+        "violacoes": []
+      },
+      {
+        "fonte": "cebraspe",
+        "id": "PC_TO_26_OFICIAL",
+        "titulo": "PC TO 26 OFICIAL",
+        "situacao": "so_revisao",
+        "detalhe": "seguranca/estadual/TO",
+        "slug": "pc-to-2026-oficial",
+        "campos": {
+          "prazos.isencao": "ausente",
+          "prazos.inscricao": "ausente"
+        },
+        "violacoes": []
+      },
+      {
+        "fonte": "cebraspe",
+        "id": "PC_TO_26_PERITO",
+        "titulo": "PC TO 26 PERITO",
+        "situacao": "so_revisao",
+        "detalhe": "seguranca/estadual/TO",
+        "slug": "pc-to-2026-perito",
+        "campos": {
+          "prazos.isencao": "ausente",
+          "prazos.inscricao": "ausente"
+        },
         "violacoes": []
       },
       {
@@ -1033,12 +1022,12 @@
     ]
   },
   "fgv": {
-    "inicio": "2026-12-18T08:36:01-03:00",
-    "fim": "2026-12-18T08:41:52-03:00",
+    "inicio": "2026-12-18T21:02:26-03:00",
+    "fim": "2026-12-18T21:08:21-03:00",
     "erro_fonte": null,
     "contagem": {
       "fora_do_escopo": 26,
-      "publicado": 7,
+      "publicado": 8,
       "erro": 1,
       "encerrado": 41,
       "so_revisao": 22,
@@ -1053,6 +1042,22 @@
         "detalhe": "",
         "slug": null,
         "campos": {},
+        "violacoes": []
+      },
+      {
+        "fonte": "fgv",
+        "id": "rfb26",
+        "titulo": "Concurso Público para a Receita Federal do Brasil",
+        "situacao": "publicado",
+        "detalhe": "fiscal/federal/BR",
+        "slug": "receita-federal-2026",
+        "campos": {
+          "prazos.isencao": "verificado",
+          "prazos.inscricao": "verificado",
+          "etapas.0": "verificado",
+          "etapas.1": "verificado",
+          "etapas.2": "verificado"
+        },
         "violacoes": []
       },
       {
