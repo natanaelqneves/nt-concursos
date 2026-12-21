@@ -1,12 +1,12 @@
 {
   "aocp": {
-    "inicio": "2026-12-20T08:11:26-03:00",
-    "fim": "2026-12-20T08:13:31-03:00",
+    "inicio": "2026-12-20T21:10:19-03:00",
+    "fim": "2026-12-20T21:11:55-03:00",
     "erro_fonte": null,
     "contagem": {
-      "erro": 5,
+      "erro": 6,
       "fora_do_escopo": 3,
-      "sem_edital": 2
+      "sem_edital": 1
     },
     "registros": [
       {
@@ -73,8 +73,8 @@
         "fonte": "aocp",
         "id": "715",
         "titulo": "CBMPE - CORPO DE BOMBEIROS MILITAR DE PERNAMBUCO",
-        "situacao": "sem_edital",
-        "detalhe": "seguranca/estadual/PE",
+        "situacao": "erro",
+        "detalhe": "ErroColeta: https://arquivos-site.institutoaocp.org.br/publicacoes/af766320-b99c-4c1b-b803-12351ce250ed.pdf: robots.txt não permite: https://arquivos-site.institutoaocp.org.br/publicacoes/af766320-b99c-4c1b-b803-12351ce250ed.pdf",
         "slug": null,
         "campos": {},
         "violacoes": []
@@ -112,8 +112,8 @@
     ]
   },
   "avulsos": {
-    "inicio": "2026-12-20T08:13:32-03:00",
-    "fim": "2026-12-20T08:15:21-03:00",
+    "inicio": "2026-12-20T21:11:55-03:00",
+    "fim": "2026-12-20T21:13:53-03:00",
     "erro_fonte": null,
     "contagem": {
       "publicado": 11,
@@ -325,8 +325,8 @@
     ]
   },
   "cebraspe": {
-    "inicio": "2026-12-20T08:02:56-03:00",
-    "fim": "2026-12-20T08:05:29-03:00",
+    "inicio": "2026-12-20T21:01:44-03:00",
+    "fim": "2026-12-20T21:04:18-03:00",
     "erro_fonte": null,
     "contagem": {
       "fora_do_escopo": 16,
@@ -1013,8 +1013,8 @@
     ]
   },
   "fgv": {
-    "inicio": "2026-12-20T08:05:29-03:00",
-    "fim": "2026-12-20T08:11:25-03:00",
+    "inicio": "2026-12-20T21:04:19-03:00",
+    "fim": "2026-12-20T21:10:18-03:00",
     "erro_fonte": null,
     "contagem": {
       "fora_do_escopo": 26,
