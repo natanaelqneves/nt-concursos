@@ -1,7 +1,7 @@
 {
   "aocp": {
-    "inicio": "2026-12-21T10:35:17-03:00",
-    "fim": "2026-12-21T10:35:42-03:00",
+    "inicio": "2026-12-21T23:37:34-03:00",
+    "fim": "2026-12-21T23:37:59-03:00",
     "erro_fonte": null,
     "contagem": {
       "erro": 7,
@@ -111,8 +111,8 @@
     ]
   },
   "avulsos": {
-    "inicio": "2026-12-21T10:35:43-03:00",
-    "fim": "2026-12-21T10:37:34-03:00",
+    "inicio": "2026-12-21T23:37:59-03:00",
+    "fim": "2026-12-21T23:39:48-03:00",
     "erro_fonte": null,
     "contagem": {
       "publicado": 11,
@@ -324,11 +324,11 @@
     ]
   },
   "cebraspe": {
-    "inicio": "2026-12-21T10:26:41-03:00",
-    "fim": "2026-12-21T10:29:15-03:00",
+    "inicio": "2026-12-21T23:28:59-03:00",
+    "fim": "2026-12-21T23:31:34-03:00",
     "erro_fonte": null,
     "contagem": {
-      "fora_do_escopo": 16,
+      "fora_do_escopo": 17,
       "so_revisao": 7,
       "publicado": 8,
       "encerrado": 22,
@@ -339,6 +339,16 @@
         "fonte": "cebraspe",
         "id": "AGSUS_26_SNF",
         "titulo": "AGSUS 26 SNF",
+        "situacao": "fora_do_escopo",
+        "detalhe": "",
+        "slug": null,
+        "campos": {},
+        "violacoes": []
+      },
+      {
+        "fonte": "cebraspe",
+        "id": "ANPD_26",
+        "titulo": "ANPD_26",
         "situacao": "fora_do_escopo",
         "detalhe": "",
         "slug": null,
@@ -1012,13 +1022,13 @@
     ]
   },
   "fgv": {
-    "inicio": "2026-12-21T10:29:16-03:00",
-    "fim": "2026-12-21T10:35:17-03:00",
+    "inicio": "2026-12-21T23:31:34-03:00",
+    "fim": "2026-12-21T23:37:34-03:00",
     "erro_fonte": null,
     "contagem": {
       "fora_do_escopo": 26,
-      "publicado": 8,
-      "erro": 1,
+      "publicado": 7,
+      "erro": 2,
       "encerrado": 41,
       "so_revisao": 22,
       "sem_edital": 7
@@ -1102,13 +1112,10 @@
         "fonte": "fgv",
         "id": "tjpb26",
         "titulo": "Concurso Público para Tribunal de Justiça do Estado da Paraíba",
-        "situacao": "publicado",
-        "detalhe": "tribunal/estadual/PB",
-        "slug": "tj-pb-2026",
-        "campos": {
-          "prazos.isencao": "verificado",
-          "prazos.inscricao": "verificado"
-        },
+        "situacao": "erro",
+        "detalhe": "ValueError: PDF com mais de 400 páginas\nTraceback (most recent call last):\n  File \"/home/runner/work/nt-concursos/nt-concursos/collector/src/ntc/coleta.py\", line 195, in processar\n    return self._processar(cf, cls, reg)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/nt-concursos/nt-concursos/collector/src/ntc/coleta.py\", line 348, in _processar\n    self._baixar_mudancas(cf, edital_fonte, documentos, textos, reg)\n  File \"/home/runner/work/nt-concursos/nt-concursos/collector/src/ntc/coleta.py\", line 427, in _baixar_mudancas\n    doc, txt, pdf = self._baixar(d, f\"doc-{i}\")\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: PDF com mais de 400 páginas\n",
+        "slug": null,
+        "campos": {},
         "violacoes": []
       },
       {
