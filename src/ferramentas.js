@@ -32,7 +32,7 @@ export const GRUPOS = [
   ['Praticar', ['simulado', 'revisoes', 'flashcards', 'erros', 'mistura', 'redacao', 'prompts']],
   ['Planejar', ['perfil', 'edital', 'cronograma', 'pomodoro', 'som']],
   ['Acompanhar', ['painel', 'registro', 'nota']],
-  ['Baixar e comprar', ['apostilas', 'planilhas', 'materiais']],
+  ['Baixar e escolher', ['apostilas', 'planilhas', 'materiais']],
 ];
 export const TOTAL = GRUPOS.slice(0, 3).reduce((a, g) => a + g[1].length, 0);
 // As três com maior evidência na análise dos estudos.
@@ -58,5 +58,4 @@ export { ARTIGOS };
 export const pagina = id => PAGINAS[id] || OUTRAS[id] || ARTIGOS[id];
 export const titulo = id => id === 'inicio' ? OUTRAS.inicio.t : id === 'sobre' ? OUTRAS.sobre.t : `${(pagina(id) || OUTRAS[404]).t} | NT Concursos`;
 export const TEMAS = [['escuro', 'Verde escuro', '#08110e', '#0b6e4f'], ['verde', 'Verde claro', '#ffffff', '#0b6e4f'], ['noite', 'Roxo escuro', '#0a0a10', '#7a48ee'], ['azul', 'Azul', '#ffffff', '#1554a8'], ['vinho', 'Vinho', '#ffffff', '#8e1f3c'], ['sepia', 'Sépia', '#f6eedd', '#74450f'], ['contraste', 'Alto contraste', '#000000', '#ffe100']];
-export const NOTEBOOKS = ['2MZYnpK', '31YseVy', '1N6duPZ', '2Xz9quf', '2P9sHSA'].map((c, i) => ({ n: `Notebook ${i + 1}`, foto: '', url: `https://meli.la/${c}` }));
 export const APOSTILAS = [['portugues', 'Português'], ['matematica', 'Matemática'], ['raciocinio-logico', 'Raciocínio lógico']].map(([f, n]) => ({ n, capa: `apostilas/capa-${f}.webp`, url: `apostilas/nt-concursos-apostila-${f}.pdf` }));
