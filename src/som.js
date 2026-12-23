@@ -10,7 +10,7 @@ export const SONS = [
   { id: 'marrom', n: 'Ruído marrom', d: 'Grave e abafado, para concentrar' },
   { id: 'ondas', n: 'Ondas', d: 'Vai e volta devagar' },
 ];
-export const FAIXAS = [...MUSICAS.map((m, i) => ({ id: `m${i}`, d: 'Lo-fi do NT Concursos', ...m })), ...SONS];
+export const FAIXAS = [...MUSICAS.map((m, i) => ({ id: `m${i}`, d: 'Música do NT Concursos', ...m })), ...SONS];
 export const temMusica = MUSICAS.length > 0;
 
 let audio, agora = { tocando: false, erro: '' };
@@ -53,7 +53,8 @@ function preparar() {
   audio = new Audio();
   audio.onplay = () => definir({ tocando: true, erro: '' });
   audio.onpause = () => definir({ tocando: false });
-  audio.onended = () => trocarFaixa(1);
+  // No fim de uma música, toca a próxima e volta à primeira, sem emendar nos sons contínuos.
+  audio.onended = () => { const ms = FAIXAS.filter(f => f.arquivo), i = ms.indexOf(faixaAtual(estado())); tocar(ms[(i + 1) % ms.length].id); };
   audio.onerror = () => {
     // Páginas com regras rígidas recusam endereços blob: tenta o mesmo som embutido no endereço.
     if (audio.src.startsWith('blob:')) {

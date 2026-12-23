@@ -17,7 +17,7 @@ export const sobre = () => <Texto id="sobre">
     <h2>Somos independentes</h2>
     <p>O NT Concursos é um projeto brasileiro independente. O site não é banca examinadora nem órgão público e não representa nenhum deles. Para inscrição, datas e regras, vale sempre o edital oficial.</p>
     <h2>Como o conteúdo é feito</h2>
-    <p>Os textos e as ferramentas são criados com ajuda de inteligência artificial e podem conter erros. Por isso, seguimos algumas regras:</p>
+    <p>Os textos, as ferramentas e as músicas são criados com ajuda de inteligência artificial, e os textos podem conter erros. Por isso, seguimos algumas regras:</p>
     <ul><li>leis, prazos e números trazem o link da fonte, de preferência oficial;</li><li>cada artigo mostra a data em que as fontes foram conferidas;</li><li>os relatos de aprovados vêm de reportagens e depoimentos públicos, com link;</li><li>exemplos criados para explicar uma conta ou uma regra são apresentados como exemplos;</li><li>quando não encontramos uma informação confiável, dizemos isso no texto.</li></ul>
     <h2>Encontrou um erro?</h2>
     <p>Avise pela <Elo para="contato">página de contato</Elo>, com o endereço da página e o trecho. Se o erro se confirmar na fonte, o texto é corrigido.</p>

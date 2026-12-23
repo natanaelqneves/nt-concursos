@@ -13,7 +13,7 @@ import { VISIVEL } from '../conta.js';
 import { inicial, mudar, useEstado } from '../estado.js';
 import { APOSTILAS, ARTIGOS, GRUPOS, PAGINAS, RESSALVA, TOPO, TOTAL } from '../ferramentas.js';
 import { Elo } from '../rotas.jsx';
-import { SONS, faixaAtual, tocar, useSom } from '../som.js';
+import { FAIXAS, faixaAtual, tocar, useSom } from '../som.js';
 
 const VAZIO = inicial();
 const H2 = p => <h2 className="max-w-2xl text-3xl font-bold tracking-tight sm:text-4xl" {...p} />;
@@ -62,7 +62,7 @@ function Som() {
   return <section className="miolo py-16 sm:py-24"><Revela className="grid items-center gap-8 rounded-3xl bg-fill p-6 text-white sm:p-10 lg:grid-cols-2 lg:gap-14 [&_:focus-visible]:outline-white">
     <div><h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Som que segue você pelo site</h2><p className="mt-3 text-lg opacity-85">Ligue agora e continue lendo. No pomodoro, ele toca no foco e para na pausa.</p></div>
     <div><div className="flex items-center gap-5"><BotaoTocar className="size-20 bg-white! text-black! [&_svg]:size-8" /><div><p className="text-2xl font-bold">{atual.n}</p><p className="opacity-85">{som.erro || (som.tocando ? 'Tocando' : atual.d)}</p></div><Onda ativa={som.tocando} className="ml-auto h-8" /></div>
-      <div className="mt-6 flex flex-wrap gap-2">{SONS.map(f => <button key={f.id} type="button" aria-pressed={f.id === atual.id} onClick={() => tocar(f.id)} className="min-h-11 rounded-full border border-white/40 px-4 font-medium transition hover:border-white aria-pressed:bg-white aria-pressed:text-black">{f.n}</button>)}</div></div>
+      <div className="mt-6 flex flex-wrap gap-2">{FAIXAS.map(f => <button key={f.id} type="button" aria-pressed={f.id === atual.id} onClick={() => tocar(f.id)} className="min-h-11 rounded-full border border-white/40 px-4 font-medium transition hover:border-white aria-pressed:bg-white aria-pressed:text-black">{f.n}</button>)}</div></div>
   </Revela></section>;
 }
 function Baixar() {
