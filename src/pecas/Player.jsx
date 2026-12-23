@@ -23,8 +23,14 @@ export function Faixas({ className }) {
   })}</ul>;
 }
 export function Volume() {
+  const S = useEstado(), { semVolume } = useSom();
+  if (semVolume) return <p className="flex min-h-11 items-center gap-3 text-sm text-soft"><Volume2 aria-hidden className="size-5 shrink-0" />Neste aparelho, ajuste o volume pelos botões laterais.</p>;
+  return <label className="flex min-h-11 items-center gap-3 text-soft"><Volume2 aria-hidden className="size-5 shrink-0" /><span className="sr-only">Volume</span><input type="range" min="0" max="1" step="0.05" value={S.som.vol} onChange={e => volume(+e.target.value)} className="w-full min-w-0 max-w-60" /><span aria-hidden className="w-11 shrink-0 text-right text-sm tabular-nums">{Math.round(S.som.vol * 100)}%</span></label>;
+}
+// Som escolhido e volume, logo abaixo do relógio.
+export function SomDoFoco() {
   const S = useEstado();
-  return <label className="flex min-h-11 items-center gap-3 text-soft"><Volume2 aria-hidden className="size-5 shrink-0" /><span className="sr-only">Volume</span><input type="range" min="0" max="1" step="0.05" value={S.som.vol} onChange={e => volume(+e.target.value)} className="w-full max-w-60" /></label>;
+  return <div className="mt-5 flex items-center gap-4 rounded-xl border border-line bg-bg p-3"><BotaoTocar /><div className="min-w-0 flex-1"><p className="truncate font-semibold">{faixaAtual(S).n}</p><Volume /></div></div>;
 }
 export const ComPomodoro = () => { const S = useEstado(); return <Marcar checked={S.som.foco} onChange={e => mudar(N => { N.som.foco = e.target.checked; })}>Tocar no foco e parar na pausa do pomodoro</Marcar>; };
 

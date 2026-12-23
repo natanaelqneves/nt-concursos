@@ -19,7 +19,7 @@ import { BarraSom } from './Player.jsx';
 
 // O símbolo é src/marca/icone.svg ou .png: trocar o arquivo troca no topo e na aba do navegador.
 const [ICONE] = Object.values(import.meta.glob('../marca/icone.*', { eager: true, import: 'default', query: '?url' }));
-const Marca = ({ onClick }) => <Elo para="inicio" onClick={onClick} className="flex min-h-11 items-center gap-2.5 text-lg font-bold tracking-tight whitespace-nowrap"><img src={ICONE} alt="" width="34" height="34" className="size-8.5 object-contain" />NT Concursos</Elo>;
+const Marca = ({ onClick }) => <Elo para="inicio" onClick={onClick} className="flex min-h-11 items-center gap-2.5 text-lg font-bold tracking-tight whitespace-nowrap"><img src={ICONE} alt="" width="34" height="34" className="size-8.5 object-contain" /><span className="marca-nome">NT Concursos</span></Elo>;
 
 function Navegacao({ id, ir }) {
   const item = (k, Icone, n) => <li key={k}><Elo para={k} onClick={ir} aria-current={k === id || (k === 'artigos' && ARTIGOS[id]) ? 'page' : undefined} className="flex min-h-11 items-center gap-3 rounded-lg px-3 text-soft transition hover:bg-tint hover:text-ink aria-[current]:bg-tint aria-[current]:font-semibold aria-[current]:text-pen"><Icone aria-hidden className="size-5 shrink-0" />{n}</Elo></li>;
@@ -59,7 +59,7 @@ function Relogio() {
   const { t } = useEstado(), montado = useMontado();
   useAgora(!!t.end);
   if (!montado || !t.end) return null;
-  return <Elo para="pomodoro" aria-label="Pomodoro em andamento" className="flex min-h-11 items-center gap-2 rounded-full bg-tint px-3 font-semibold text-pen tabular-nums"><Timer aria-hidden className="size-4" />{relogio(restante(t))}</Elo>;
+  return <Elo para="pomodoro" aria-label="Pomodoro em andamento" className="tempo-topo flex min-h-11 shrink-0 items-center gap-2 rounded-full bg-tint px-3 font-semibold whitespace-nowrap text-pen tabular-nums"><Timer aria-hidden className="size-4" />{relogio(restante(t))}</Elo>;
 }
 function Topo({ id, largo }) {
   const c = useConta(), dentro = conectada(c), icone = 'grid size-11 place-items-center rounded-lg text-soft hover:bg-tint hover:text-ink';
