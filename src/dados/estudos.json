@@ -1,0 +1,136 @@
+{
+ "perfil": [
+  "O perfil é uma preferência, não um destino. Uma meta-análise de 21 estudos com 1.712 participantes achou um ganho pequeno ao combinar o ensino com o estilo do aluno (g = 0,31), e só cerca de 26% das medidas apoiaram a ideia. Os autores não recomendam adotar isso em larga escala. Por isso, aqui o perfil só ajuda a começar.",
+  [
+   [
+    "Clinton-Lisell e Litzinger, 2024",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11270031/"
+   ]
+  ]
+ ],
+ "simulado": [
+  "Testar o que você sabe ensina mais do que só reler. Em 222 estudos com 48.478 alunos, fazer testes durante o curso melhorou o aprendizado (efeito médio, g = 0,50).",
+  [
+   [
+    "Yang e colegas, 2021",
+    "https://scholars.hkbu.edu.hk/en/publications/testing-quizzing-boosts-classroom-learning-a-systematic-and-meta-/"
+   ]
+  ]
+ ],
+ "revisoes": [
+  "Tentar lembrar em dias diferentes funciona melhor do que concentrar tudo de uma vez (g = 0,74, em 29 estudos). Tente lembrar antes de abrir o resumo.",
+  [
+   [
+    "Latimier e colegas, 2021",
+    "https://link.springer.com/10.1007/s10648-020-09572-8"
+   ]
+  ]
+ ],
+ "flashcards": [
+  "Juntam as duas técnicas com melhor evidência: testar a memória e espaçar as revisões.",
+  [
+   [
+    "Yang e colegas, 2021",
+    "https://scholars.hkbu.edu.hk/en/publications/testing-quizzing-boosts-classroom-learning-a-systematic-and-meta-/"
+   ],
+   [
+    "Latimier e colegas, 2021",
+    "https://link.springer.com/10.1007/s10648-020-09572-8"
+   ]
+  ]
+ ],
+ "erros": [
+  "Errar ajuda a aprender quando você corrige e entende o motivo.",
+  [
+   [
+    "Metcalfe, 2017",
+    "https://annualreviews.org/doi/abs/10.1146/annurev-psych-010416-044022"
+   ]
+  ]
+ ],
+ "mistura": [
+  "Alternar tipos de problema ajudou em matemática (g = 0,34). Com textos, o efeito não foi significativo.",
+  [
+   [
+    "Brunmair e Richter, 2019",
+    "https://www.psychologie.uni-wuerzburg.de/fileadmin/06020400/2019/Brunmair_Richter_in_press__2019_META-ANALYSIS_OF_INTERLEAVED_LEARNING.pdf"
+   ]
+  ]
+ ],
+ "redacao": [
+  "Avaliar o próprio texto com critérios melhorou a escrita em estudos com alunos do 1º ao 8º ano (0,62).",
+  [
+   [
+    "Graham e colegas, 2015",
+    "https://www.journals.uchicago.edu/doi/10.1086/681947"
+   ]
+  ]
+ ],
+ "painel": [
+  "Acompanhar o próprio progresso ajuda a cumprir metas (d = 0,40, em 138 estudos sobre metas em geral, não sobre provas).",
+  [
+   [
+    "Harkin e colegas, 2016",
+    "https://eprints.whiterose.ac.uk/id/eprint/87431/"
+   ]
+  ]
+ ],
+ "registro": [
+  "Acompanhar o próprio progresso ajuda a cumprir metas (d = 0,40, em 138 estudos sobre metas em geral, não sobre provas).",
+  [
+   [
+    "Harkin e colegas, 2016",
+    "https://eprints.whiterose.ac.uk/id/eprint/87431/"
+   ]
+  ]
+ ],
+ "edital": [
+  "Acompanhar o próprio progresso ajuda a cumprir metas (d = 0,40, em 138 estudos sobre metas em geral, não sobre provas).",
+  [
+   [
+    "Harkin e colegas, 2016",
+    "https://eprints.whiterose.ac.uk/id/eprint/87431/"
+   ]
+  ]
+ ],
+ "cronograma": [
+  "Quem organiza melhor o tempo tende a ter desempenho acadêmico um pouco maior (r = 0,26). É uma associação, não prova de causa, e ela não apareceu em testes padronizados.",
+  [
+   [
+    "Aeon e colegas, 2021",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7799745"
+   ]
+  ]
+ ],
+ "apostilas": [
+  "A teoria é a base. Só reler rende menos do que testar e espaçar, então faça as questões de cada capítulo.",
+  [
+   [
+    "Donoghue e Hattie, 2021",
+    "https://www.frontiersin.org/articles/10.3389/feduc.2021.581216/full"
+   ]
+  ]
+ ],
+ "pomodoro": [
+  "Pausas programadas podem ajudar na concentração, mas os estudos não mostram ganho em nota. Se cansar, mude o tempo.",
+  [
+   [
+    "Biwer e colegas, 2023",
+    "https://cris.maastrichtuniversity.nl/en/publications/understanding-effort-regulation-comparing-pomodoro-breaks-and-sel"
+   ],
+   [
+    "estudo de 2025",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12292963/"
+   ]
+  ]
+ ],
+ "prompts": [
+  "Tente responder antes de pedir a resposta. Em um experimento com quase mil alunos, quem usou a IA livremente foi 17% pior na prova sem ela. Com uma versão feita para proteger o aprendizado, quase toda a perda sumiu.",
+  [
+   [
+    "Bastani e colegas, 2025",
+    "https://ideas.repec.org/a/nas/journl/v122y2025pe2422633122.html"
+   ]
+  ]
+ ]
+}

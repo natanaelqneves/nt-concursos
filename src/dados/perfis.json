@@ -1,0 +1,141 @@
+{
+ "perfis": {
+  "audio": {
+   "n": "Áudio",
+   "d": "Estuda no ônibus, na academia ou fazendo tarefas de casa.",
+   "c": "Grave seus resumos com a própria voz ou use o leitor de texto do celular. Prefira áudios de até 10 minutos, um assunto por vez.",
+   "a": "Pare o áudio a cada ideia e responda em voz alta antes de continuar. Só ouvir dá sensação de aprender, mas não mostra o que ficou.",
+   "f": [
+    "flashcards",
+    "revisoes",
+    "simulado"
+   ],
+   "p": [
+    "roteiro",
+    "revisao",
+    "ensinar"
+   ],
+   "m": "Fones de ouvido"
+  },
+  "video": {
+   "n": "Vídeo",
+   "d": "Prefere videoaula e precisa ver o professor resolver.",
+   "c": "Assista a uma aula por vez e anote só o que não sabia. Aumente a velocidade apenas quando já conhecer o assunto.",
+   "a": "Antes da aula, escreva 3 perguntas. Depois, feche o vídeo, responda sem consultar e faça 10 questões do assunto.",
+   "f": [
+    "simulado",
+    "erros",
+    "pomodoro"
+   ],
+   "p": [
+    "videoaula",
+    "ineditas",
+    "zero"
+   ],
+   "m": "Cursinhos"
+  },
+  "pdf": {
+   "n": "PDF",
+   "d": "Lê na tela, grifa e busca palavras no arquivo.",
+   "c": "Grife pouco: no máximo uma frase por parágrafo. Anote ao lado a pergunta que aquele trecho responde.",
+   "a": "Na revisão, leia só as perguntas e tente responder antes de olhar o grifo. Transforme o que errar em flashcard.",
+   "f": [
+    "apostilas",
+    "flashcards",
+    "edital"
+   ],
+   "p": [
+    "resumo",
+    "flash",
+    "lei"
+   ],
+   "m": "Tablet"
+  },
+  "livro": {
+   "n": "Livro",
+   "d": "Rende mais no papel, longe da tela.",
+   "c": "Leia um capítulo por sessão, com o celular longe. Transforme cada subtítulo em pergunta antes de começar.",
+   "a": "Feche o livro no fim do capítulo e escreva o que lembra. Confira, marque o que faltou e agende a revisão.",
+   "f": [
+    "revisoes",
+    "erros",
+    "cronograma"
+   ],
+   "p": [
+    "capitulo",
+    "ensinar",
+    "comparar"
+   ],
+   "m": "Livros e apostilas"
+  },
+  "tec": {
+   "n": "Tecnológico",
+   "d": "Gosta de aplicativo, planilha e inteligência artificial.",
+   "c": "Deixe o edital, as revisões e o registro aqui no site e abra tudo pelo Seu dia de estudo.",
+   "a": "Limite o tempo de configurar ferramenta. Tente responder antes de perguntar para a IA e confira na fonte o que ela disser.",
+   "f": [
+    "simulado",
+    "painel",
+    "mistura"
+   ],
+   "p": [
+    "edital",
+    "ineditas",
+    "erros"
+   ],
+   "m": "Notebook"
+  },
+  "escritor": {
+   "n": "Escritor",
+   "d": "Precisa transcrever para fixar.",
+   "c": "Leia um trecho curto, feche o material e escreva com as suas palavras. Copiar olhando cansa a mão e exige pouco da memória.",
+   "a": "Compare com o original e reescreva só o que faltou. Guarde uma regra por erro no caderno de erros.",
+   "f": [
+    "erros",
+    "redacao",
+    "revisoes"
+   ],
+   "p": [
+    "transcrever",
+    "ensinar",
+    "esqueleto"
+   ],
+   "m": "Cadernos"
+  }
+ },
+ "perguntas": [
+  [
+   "Sobraram 30 minutos. O que você faz primeiro?",
+   [
+    "Coloco um áudio e saio andando",
+    "Abro uma videoaula",
+    "Abro um PDF e começo a grifar",
+    "Pego o livro",
+    "Abro um aplicativo ou planilha",
+    "Pego caderno e caneta"
+   ]
+  ],
+  [
+   "Um assunto não entrou na cabeça. O que costuma resolver?",
+   [
+    "Ouvir alguém explicando",
+    "Ver o passo a passo na tela",
+    "Ler de novo o trecho certo",
+    "Ler outro autor",
+    "Perguntar para uma IA ou pesquisar",
+    "Escrever com as minhas palavras"
+   ]
+  ],
+  [
+   "Como ficam suas anotações?",
+   [
+    "Gravo áudios para mim",
+    "Print ou marcação da aula",
+    "Comentários no próprio PDF",
+    "Na margem do livro",
+    "No celular ou no computador",
+    "Em cadernos e folhas à mão"
+   ]
+  ]
+ ]
+}

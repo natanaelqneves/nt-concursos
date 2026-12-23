@@ -1,0 +1,198 @@
+[
+ {
+  "id": "edital",
+  "etapa": "plano",
+  "titulo": "Edital em plano de estudos",
+  "quando": "Quando o edital saiu e você não sabe por onde começar.",
+  "texto": "Vou prestar o concurso para {cargo}, banca {banca}, com prova em {prova}. Tenho {horas} horas por dia para estudar.\n\nAbaixo está o conteúdo programático do edital. Faça o seguinte:\n1. Organize as matérias em uma tabela com número de questões e peso, se o texto informar. Se não informar, escreva \"não consta\".\n2. Classifique cada matéria em prioridade alta, média ou baixa e explique o critério em uma frase.\n3. Monte um plano semana a semana até a prova, com teoria, questões e revisão.\n4. Reserve as duas últimas semanas para revisão e simulados.\n\nUse só o que está no texto. Não invente tópicos nem pesos.\n\n[[COLE AQUI O CONTEÚDO PROGRAMÁTICO DO EDITAL]]"
+ },
+ {
+  "id": "semana",
+  "etapa": "plano",
+  "titulo": "Cronograma da semana",
+  "quando": "Para encaixar o estudo na sua rotina real.",
+  "texto": "Monte meu cronograma de estudos desta semana para {cargo}. Tenho cerca de {horas} horas por dia.\n\nAntes de montar, me pergunte, uma pergunta por vez:\n- quais dias e horários tenho livres;\n- quais matérias estou estudando;\n- em qual delas tenho mais dificuldade.\n\nDepois entregue uma tabela por dia, com blocos de até 50 minutos, no máximo 3 matérias por dia e um espaço vazio na semana para compensar atrasos."
+ },
+ {
+  "id": "diagnostico",
+  "etapa": "plano",
+  "titulo": "Descobrir meu nível",
+  "quando": "Antes de estudar uma matéria do zero ou retomar.",
+  "texto": "Quero descobrir meu nível em {materia} para o concurso de {cargo}, banca {banca}.\n\nFaça 10 perguntas, uma por vez, começando fácil e aumentando a dificuldade. Espere minha resposta antes de seguir e não diga se acertei até o fim.\n\nNo final, mostre:\n1. o que já domino;\n2. o que sei pela metade;\n3. o que preciso estudar do zero;\n4. em que ordem estudar os 5 próximos assuntos."
+ },
+ {
+  "id": "atraso",
+  "etapa": "plano",
+  "titulo": "Recuperar atraso",
+  "quando": "Quando o plano furou e a matéria acumulou.",
+  "texto": "Atrasei meus estudos para {cargo}. A prova é em {prova} e tenho {horas} horas por dia.\n\nVou listar o que falta estudar. Separe em três grupos: estudar por completo, estudar só o essencial, e deixar por último. Justifique cada escolha em uma frase e aponte o risco de deixar cada item por último.\n\nDepois monte um plano realista para os próximos 14 dias. Não aumente minhas horas por dia.\n\n[[LISTE AQUI AS MATÉRIAS E OS ASSUNTOS QUE FALTAM]]"
+ },
+ {
+  "id": "zero",
+  "etapa": "entender",
+  "titulo": "Explicar do zero",
+  "quando": "Primeiro contato com um assunto difícil.",
+  "texto": "Explique {assunto}, da matéria {materia}, para quem nunca estudou o tema e vai fazer a prova de {cargo}.\n\nSiga esta ordem:\n1. a ideia central em duas frases simples;\n2. um exemplo do dia a dia;\n3. a explicação técnica, com os termos que caem em prova;\n4. as exceções;\n5. três erros comuns de candidatos.\n\nNo fim, faça 3 perguntas curtas para checar se entendi. Se não tiver certeza de alguma informação, avise."
+ },
+ {
+  "id": "lei",
+  "etapa": "entender",
+  "titulo": "Lei seca explicada",
+  "quando": "Para ler artigo de lei sem se perder.",
+  "texto": "Vou colar um trecho de lei. Trabalhe somente com esse texto.\n\nPara cada artigo:\n1. explique em linguagem simples;\n2. destaque prazos, números, exceções e palavras como \"poderá\", \"deverá\", \"salvo\" e \"vedado\";\n3. mostre uma troca de palavra que a banca {banca} poderia fazer para deixar a frase errada.\n\nNão cite outros artigos, súmulas ou decisões de memória. Se o trecho depender de outra norma, diga qual parte preciso consultar.\n\n[[COLE AQUI O TEXTO OFICIAL DA LEI]]"
+ },
+ {
+  "id": "comparar",
+  "etapa": "entender",
+  "titulo": "Comparar conceitos parecidos",
+  "quando": "Quando você confunde dois termos na hora da prova.",
+  "texto": "Confundo estes conceitos de {materia}: [[ESCREVA OS CONCEITOS, POR EXEMPLO: DOLO E CULPA]].\n\nFaça uma tabela comparando definição, característica principal, exemplo e palavra-chave que identifica cada um no enunciado.\n\nDepois crie 6 situações curtas e misturadas para eu classificar, uma por vez. Corrija cada resposta explicando a pista que eu deveria ter visto."
+ },
+ {
+  "id": "ensinar",
+  "etapa": "entender",
+  "titulo": "Eu explico, a IA corrige",
+  "quando": "Para testar se você entendeu mesmo.",
+  "texto": "Vou explicar {assunto}, de {materia}, com as minhas palavras. Aja como um professor exigente.\n\nDepois da minha explicação:\n1. diga o que está certo;\n2. corrija o que está errado;\n3. aponte o que faltou e costuma cair em prova;\n4. faça uma pergunta que teste meu ponto mais fraco.\n\nNão reescreva tudo por mim. Minha explicação:\n\n[[ESCREVA OU DITE SUA EXPLICAÇÃO]]"
+ },
+ {
+  "id": "roteiro",
+  "etapa": "memorizar",
+  "titulo": "Resumo para ouvir",
+  "quando": "Para gravar no celular e revisar no ônibus.",
+  "texto": "Transforme o material abaixo em um roteiro de áudio de cerca de 5 minutos sobre {assunto}, para eu gravar com a minha voz ou ouvir no leitor de texto.\n\nRegras:\n- frases curtas, como em uma conversa, sem tabelas nem símbolos;\n- a cada ideia, faça uma pergunta e escreva \"pausa\", para eu responder em voz alta antes de ouvir a resposta;\n- repita prazos, números e exceções no fim;\n- não acrescente nada que não esteja no material.\n\n[[COLE SEU RESUMO OU O TEXTO DA LEI]]"
+ },
+ {
+  "id": "videoaula",
+  "etapa": "entender",
+  "titulo": "Perguntas para uma videoaula",
+  "quando": "Para não assistir no modo automático.",
+  "texto": "Vou assistir a uma videoaula de {materia} sobre {assunto}, para o concurso de {cargo}.\n\nAntes da aula, me dê 5 perguntas que eu deveria conseguir responder no fim. Não mostre as respostas.\n\nDepois que eu assistir, vou responder com as minhas palavras. Corrija cada resposta, aponte o que faltou e crie 3 questões no estilo da banca {banca}."
+ },
+ {
+  "id": "capitulo",
+  "etapa": "entender",
+  "titulo": "Antes e depois do capítulo",
+  "quando": "Para ler livro ou PDF com objetivo.",
+  "texto": "Vou ler um capítulo de {materia} sobre {assunto}. Vou colar o sumário ou os subtítulos.\n\nPrimeiro, transforme cada subtítulo em uma pergunta e diga em quais devo prestar mais atenção para {cargo}.\n\nQuando eu voltar da leitura, faça as perguntas uma por vez, sem me deixar consultar o texto. No fim, liste o que preciso reler.\n\n[[COLE O SUMÁRIO OU OS SUBTÍTULOS]]"
+ },
+ {
+  "id": "transcrever",
+  "etapa": "memorizar",
+  "titulo": "Escrever de memória e comparar",
+  "quando": "Para quem aprende escrevendo.",
+  "texto": "Vou escrever de memória tudo o que lembro sobre {assunto}, de {materia}. Depois vou colar o texto original.\n\nCompare os dois e mostre:\n1. o que escrevi certo;\n2. o que esqueci;\n3. o que troquei ou inventei;\n4. as 3 frases que devo reescrever à mão hoje.\n\nNão refaça o resumo por mim.\n\nO que lembro: [[ESCREVA SEM CONSULTAR]]\nTexto original: [[COLE DEPOIS DE ESCREVER]]"
+ },
+ {
+  "id": "flash",
+  "etapa": "memorizar",
+  "titulo": "Criar flashcards",
+  "quando": "Para revisar aos poucos, no Anki ou no papel.",
+  "texto": "Crie 20 flashcards sobre {assunto}, de {materia}, para o concurso de {cargo}.\n\nRegras:\n- uma informação por cartão;\n- pergunta direta e resposta com no máximo 20 palavras;\n- inclua exceções, prazos e pegadinhas;\n- não repita a mesma ideia.\n\nEntregue em um bloco de código, uma linha por cartão, no formato pergunta;resposta, sem usar ponto e vírgula dentro do texto, para eu importar no Anki.\n\nUse este material como fonte:\n[[COLE SEU RESUMO OU O TEXTO DA LEI]]"
+ },
+ {
+  "id": "mnemonico",
+  "etapa": "memorizar",
+  "titulo": "Inventar mnemônicos",
+  "quando": "Para listas que não entram na cabeça.",
+  "texto": "Preciso memorizar esta lista de {materia}:\n\n[[COLE A LISTA]]\n\nCrie 3 opções: uma sigla ou palavra, uma frase engraçada e uma pequena história visual. Mostre qual parte representa cada item da lista e confira se nenhum item ficou de fora.\n\nDepois me peça para repetir a lista sem olhar e corrija."
+ },
+ {
+  "id": "resumo",
+  "etapa": "memorizar",
+  "titulo": "Resumo de uma página",
+  "quando": "Para transformar uma aula longa em revisão rápida.",
+  "texto": "Resuma o material abaixo, sobre {assunto}, em uma página para revisão antes da prova da banca {banca}.\n\nInclua:\n- os conceitos indispensáveis;\n- regras e exceções lado a lado;\n- prazos e números;\n- 5 frases do tipo \"se o enunciado disser X, pense em Y\".\n\nNão acrescente informação que não esteja no material. Se algo parecer desatualizado ou contraditório, sinalize.\n\n[[COLE O MATERIAL DA AULA OU DO PDF]]"
+ },
+ {
+  "id": "revisao",
+  "etapa": "memorizar",
+  "titulo": "Revisão ativa de 10 minutos",
+  "quando": "No ônibus, na fila ou antes de dormir.",
+  "texto": "Faça comigo uma revisão rápida de {assunto}, de {materia}.\n\nFaça uma pergunta curta por vez, sem alternativas. Depois da minha resposta, diga se está certa e complete em no máximo duas frases.\n\nSe eu errar, repita a mesma ideia com outra pergunta mais adiante. Pare após 12 perguntas e liste só o que preciso rever amanhã."
+ },
+ {
+  "id": "ineditas",
+  "etapa": "questoes",
+  "titulo": "Questões no estilo da banca",
+  "quando": "Para treinar logo depois da teoria.",
+  "texto": "Crie 10 questões inéditas sobre {assunto}, de {materia}, para {cargo}, no estilo da banca {banca}.\n\nSe a banca for Cebraspe, use itens de certo ou errado. Nas demais, use cinco alternativas.\n\nApresente uma questão por vez e espere minha resposta. Depois mostre o gabarito, a justificativa e por que as outras opções estão erradas.\n\nNão diga que a questão é de prova anterior. Se tiver dúvida sobre o gabarito, descarte a questão e faça outra."
+ },
+ {
+  "id": "comentar",
+  "etapa": "questoes",
+  "titulo": "Comentar uma questão",
+  "quando": "Quando o gabarito não faz sentido para você.",
+  "texto": "Comente a questão abaixo para quem estuda para {cargo}.\n\n1. Diga o que o enunciado pede.\n2. Resolva passo a passo.\n3. Analise cada alternativa e aponte o trecho exato que a torna certa ou errada.\n4. Mostre a pegadinha, se houver.\n5. Resuma a regra em uma frase.\n\nSe a sua resposta for diferente do gabarito que informei, explique a divergência em vez de tentar justificar o gabarito.\n\n[[COLE A QUESTÃO, AS ALTERNATIVAS, O GABARITO E A SUA RESPOSTA]]"
+ },
+ {
+  "id": "erros",
+  "etapa": "questoes",
+  "titulo": "Caderno de erros",
+  "quando": "Depois de um simulado ou lista de questões.",
+  "texto": "Vou colar questões que errei. Para cada uma, identifique a causa provável: falta de conteúdo, confusão entre conceitos, leitura apressada ou pegadinha.\n\nDepois:\n1. monte uma tabela com assunto, causa e regra que eu deveria lembrar;\n2. mostre o padrão que mais se repete;\n3. diga os 3 assuntos que devo revisar primeiro;\n4. crie uma questão nova para cada um desses 3 assuntos.\n\n[[COLE AS QUESTÕES ERRADAS E A ALTERNATIVA QUE VOCÊ MARCOU]]"
+ },
+ {
+  "id": "logico",
+  "etapa": "questoes",
+  "titulo": "Matemática passo a passo",
+  "quando": "Para raciocínio lógico e contas que travam.",
+  "texto": "Me ajude a resolver a questão abaixo sem entregar a resposta de imediato.\n\nDê uma dica por vez e espere minha tentativa. Se eu errar, mostre em qual passo errei. Quando eu chegar ao resultado, confira a conta de outra forma e me ensine o caminho mais rápido para a hora da prova.\n\nNo fim, crie duas questões parecidas com números diferentes.\n\n[[COLE A QUESTÃO]]"
+ },
+ {
+  "id": "corrigir",
+  "etapa": "redacao",
+  "titulo": "Corrigir minha redação",
+  "quando": "Para receber uma crítica antes de reescrever.",
+  "texto": "Corrija minha redação para o concurso de {cargo}, banca {banca}.\n\nUse os critérios do edital que vou colar. Se eu não colar, avalie tema, estrutura, argumentação, coesão e gramática, e avise que a nota é só uma estimativa.\n\nEntregue:\n1. nota por critério, com justificativa;\n2. trechos com erro e a correção;\n3. os 3 pontos que mais tiram nota;\n4. uma orientação para eu reescrever o parágrafo mais fraco.\n\nNão reescreva o texto inteiro.\n\nCritérios do edital: [[COLE OS CRITÉRIOS OU ESCREVA \"NÃO TENHO\"]]\nTema: [[ESCREVA O TEMA]]\nMeu texto: [[COLE A REDAÇÃO]]"
+ },
+ {
+  "id": "temas",
+  "etapa": "redacao",
+  "titulo": "Temas possíveis de redação",
+  "quando": "Para treinar temas variados.",
+  "texto": "Sugira 8 temas de redação plausíveis para {cargo}, banca {banca}. Deixe claro que são hipóteses de treino, não previsão.\n\nPara cada tema, dê o recorte, dois argumentos possíveis e um cuidado para não fugir do assunto. Não invente estatísticas nem citações.\n\nDepois me peça para escolher um e escreva uma proposta completa, com comando e limite de linhas."
+ },
+ {
+  "id": "esqueleto",
+  "etapa": "redacao",
+  "titulo": "Montar o esqueleto do texto",
+  "quando": "Quando a folha em branco trava você.",
+  "texto": "Quero escrever sobre este tema: [[ESCREVA O TEMA]].\n\nMe ajude a planejar o texto fazendo perguntas, uma por vez, até eu definir a tese, dois argumentos, um exemplo para cada um e a conclusão.\n\nDepois organize minhas respostas em um roteiro por parágrafo, em tópicos. Não escreva a redação por mim."
+ },
+ {
+  "id": "discursiva",
+  "etapa": "redacao",
+  "titulo": "Treinar questão discursiva",
+  "quando": "Para responder com objetividade e no limite de linhas.",
+  "texto": "Crie uma questão discursiva sobre {assunto}, de {materia}, no nível de {cargo} e no estilo da banca {banca}. Informe o limite de linhas e os pontos que cada tópico vale.\n\nEspere minha resposta. Depois mostre um espelho de correção, compare com o que escrevi e diga quais tópicos atendi, atendi em parte ou esqueci.\n\nSe algum ponto do espelho depender de lei ou jurisprudência, avise que devo conferir na fonte oficial."
+ },
+ {
+  "id": "ultima",
+  "etapa": "reta",
+  "titulo": "Plano dos últimos 7 dias",
+  "quando": "Na semana da prova.",
+  "texto": "Minha prova para {cargo}, banca {banca}, é em {prova}. Tenho {horas} horas por dia nesta última semana.\n\nMonte um plano de 7 dias só com revisão, questões e descanso, sem matéria nova. Priorize o que vou listar como fraco, inclua um simulado até o antepenúltimo dia e deixe a véspera leve.\n\nMeus pontos fracos: [[LISTE AQUI]]\nMeus pontos fortes: [[LISTE AQUI]]"
+ },
+ {
+  "id": "simulado",
+  "etapa": "reta",
+  "titulo": "Simulado misturado",
+  "quando": "Para treinar a troca rápida de assunto.",
+  "texto": "Monte um simulado de 20 questões para {cargo}, no estilo da banca {banca}, misturando estas matérias: [[LISTE AS MATÉRIAS]].\n\nMostre todas as questões de uma vez, numeradas, sem gabarito. Diga quanto tempo devo usar.\n\nQuando eu enviar minhas respostas, corrija em uma tabela, calcule o acerto por matéria e explique só as que errei. Confira cada gabarito antes de responder."
+ },
+ {
+  "id": "estrategia",
+  "etapa": "reta",
+  "titulo": "Estratégia de prova",
+  "quando": "Para decidir a ordem e o tempo de cada parte.",
+  "texto": "Me ajude a planejar a prova de {cargo}, banca {banca}.\n\nRegras da prova: [[COLE DO EDITAL: DURAÇÃO, NÚMERO DE QUESTÕES, PESOS, NOTA MÍNIMA E SE ERRO DESCONTA PONTO]]\n\nMonte uma estratégia com a ordem das matérias, minutos para cada bloco, tempo da redação, tempo do cartão-resposta e momento de pular uma questão. Explique quando vale deixar em branco, de acordo com as regras coladas. Se faltar informação, pergunte."
+ },
+ {
+  "id": "recurso",
+  "etapa": "reta",
+  "titulo": "Avaliar um recurso",
+  "quando": "Quando você discorda do gabarito preliminar.",
+  "texto": "Analise se há base para recurso contra o gabarito preliminar da questão abaixo, da banca {banca}.\n\nPrimeiro apresente o melhor argumento a favor do gabarito e depois o melhor argumento contra. Diga com franqueza se o recurso parece forte, médio ou fraco.\n\nSe houver base, escreva um rascunho objetivo e impessoal usando só as fontes que colei. Onde faltar referência, escreva \"conferir fonte\". Não invente autor, lei ou decisão.\n\n[[COLE A QUESTÃO, O GABARITO, SEU ARGUMENTO E AS FONTES]]"
+ }
+]

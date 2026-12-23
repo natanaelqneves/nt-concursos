@@ -1,0 +1,8 @@
+{
+  "audio": { "nome": "Kit áudio", "itens": ["Fones de ouvido", "Suporte de celular", "Carregador portátil"], "url": "", "loja": "" },
+  "video": { "nome": "Kit vídeo", "itens": ["Suporte de tablet ou notebook", "Fones de ouvido", "Caderno para anotações"], "url": "", "loja": "" },
+  "pdf": { "nome": "Kit PDF", "itens": ["Tablet", "Caneta para tela", "Capa com suporte"], "url": "", "loja": "" },
+  "livro": { "nome": "Kit livro", "itens": ["Suporte de leitura", "Marca-texto e marcadores de página", "Luminária de mesa"], "url": "", "loja": "" },
+  "tec": { "nome": "Kit tecnológico", "itens": ["Notebook", "Mouse e teclado", "Mesa digitalizadora"], "url": "", "loja": "" },
+  "escritor": { "nome": "Kit escritor", "itens": ["Cadernos", "Canetas pretas de corpo transparente", "Fichas para resumo"], "url": "", "loja": "" }
+}

@@ -1,0 +1,162 @@
+{
+ "prompts": [
+  [
+   "Preencha os dados do seu concurso.",
+   "Escolha a etapa: planejar, entender, memorizar, questões, redação ou reta final.",
+   "Toque em Copiar prompt e cole na sua IA.",
+   "Complete os trechos entre colchetes, como o texto da lei ou a questão."
+  ],
+  "Use a IA para tirar dúvidas, treinar e receber correção. A leitura da teoria e as questões da banca continuam sendo a base. Confira na fonte tudo que for lei ou número.",
+  "Você errou uma questão de crase e não entendeu o gabarito. Copie “Comentar uma questão”, cole a questão e veja por que cada alternativa está certa ou errada."
+ ],
+ "edital": [
+  [
+   "Copie do edital os assuntos de cada matéria e cole aqui.",
+   "Marque T ao terminar a teoria, Q ao fazer questões e R ao revisar.",
+   "Acompanhe a porcentagem de cada matéria."
+  ],
+  "Mostra o que falta e evita estudar assunto que não cai. Um tópico só está pronto com T, Q e R marcados.",
+  "Em Português, você terminou a teoria de crase e marcou T. O assunto já entra nas revisões, e o Q em branco lembra que faltam questões."
+ ],
+ "cronograma": [
+  [
+   "Adicione suas matérias.",
+   "Marque o peso no edital e a sua dificuldade em cada uma.",
+   "Informe as horas livres de cada dia e a duração do bloco.",
+   "Copie o resultado e cole onde você anota sua rotina."
+  ],
+  "Alternar matérias na semana evita abandonar as que você não gosta. Informe horas que você consegue cumprir, não as ideais.",
+  "Com 2 horas por dia e blocos de 50 minutos, cabem 2 blocos: um de revisão e um de matéria nova."
+ ],
+ "revisoes": [
+  [
+   "Anote o assunto e o dia em que estudou.",
+   "Abra esta página todos os dias e veja a lista Para hoje.",
+   "Revise e toque em Revisei. A próxima data é marcada sozinha."
+  ],
+  "Rever em intervalos crescentes ajuda a lembrar por mais tempo do que reler tudo na véspera. Revise tentando lembrar antes de olhar o resumo.",
+  "Estudou atos administrativos no dia 1. Com o padrão 1, 7 e 30, você revisa nos dias 2, 8 e 31."
+ ],
+ "pomodoro": [
+  [
+   "Escolha o tempo de foco e de pausa.",
+   "Deixe o celular no silencioso e toque em Começar.",
+   "Pare quando tocar e levante na pausa.",
+   "Depois de 4 focos, faça a pausa longa."
+  ],
+  "Ajuda a começar quando falta vontade e a manter a atenção. Use 25 minutos para leitura e 50 para listas de questões. O tempo de foco vai para o registro.",
+  "Em uma noite com 1 hora livre: 25 minutos de teoria, 5 de pausa e 25 de questões do mesmo assunto."
+ ],
+ "flashcards": [
+  [
+   "Crie cartões com uma pergunta e uma resposta curta.",
+   "Tente responder antes de tocar em Mostrar resposta.",
+   "Marque Acertei ou Errei com sinceridade."
+  ],
+  "Serve para prazos, conceitos, exceções e fórmulas. Faça cartões do que você errou, não do livro inteiro.",
+  "Pergunta: “Qual a validade de um concurso público?”. Resposta: “Até 2 anos, prorrogável uma vez por igual período”. Se acertar, o cartão volta amanhã, depois em 3 dias, 7, 15 e 30."
+ ],
+ "simulado": [
+  [
+   "Informe o número de questões, o tipo e o tempo.",
+   "Inicie o tempo e resolva uma prova anterior da sua banca.",
+   "Marque as respostas aqui.",
+   "Cole o gabarito e toque em Corrigir."
+  ],
+  "Treina o tempo e a calma, que também contam na prova. Depois de corrigir, gaste um tempo entendendo cada erro.",
+  "Em uma prova de 60 itens de certo ou errado, com 1 erro anulando 1 acerto: 40 certas, 10 erradas e 10 em branco dão 30 pontos."
+ ],
+ "nota": [
+  [
+   "Preencha questões, acertos, erros e peso de cada matéria.",
+   "Escolha quanto cada erro desconta, conforme o edital.",
+   "Informe o mínimo ou a nota de corte para comparar."
+  ],
+  "Mostra em qual matéria um acerto a mais vale mais pontos. Aumente os acertos de uma matéria e veja quanto a nota sobe.",
+  "Português com 20 questões e peso 1 vale 20 pontos. Específicas com 30 questões e peso 2 valem 60. Cada acerto em Específicas vale o dobro."
+ ],
+ "registro": [
+  [
+   "Anote matéria, minutos, questões e acertos.",
+   "Os focos do pomodoro e os simulados salvos também entram aqui.",
+   "Olhe o gráfico no fim da semana."
+  ],
+  "Mostra se você está cumprindo o plano e se os acertos sobem. Compare com as suas semanas anteriores, não com outras pessoas.",
+  "Se em uma lista de 30 questões você acertou 18, são 60%. Volte à teoria daquele assunto antes de avançar."
+ ],
+ "planilhas": [
+  [
+   "Baixe a planilha.",
+   "Abra no Excel ou no Planilhas Google.",
+   "Troque os dados de exemplo pelos seus."
+  ],
+  "São úteis para quem estuda no computador ou quer imprimir o controle. Cada planilha abaixo traz os próprios passos.",
+  "Terminou um simulado? Lance o resultado na calculadora de nota e cada questão errada no caderno de erros."
+ ],
+ "apostilas": [
+  [
+   "Escolha a matéria e leia um assunto por vez.",
+   "Faça um resumo curto com as suas palavras.",
+   "Resolva questões da sua banca sobre o mesmo assunto.",
+   "Agende a revisão."
+  ],
+  "Servem como base para começar. Compare os assuntos com o seu edital e aprofunde os que têm mais peso.",
+  "Leia a parte de porcentagem, resolva 10 questões e agende a revisão para amanhã."
+ ],
+ "materiais": [
+  [
+   "Veja o que falta na sua rotina de estudo.",
+   "Compare os pontos indicados em cada item antes de comprar."
+  ],
+  "Compre só o que resolve um problema real. Caderno, caneta e um celular já bastam para começar.",
+  "Se você lê muito PDF e sente cansaço no celular, um tablet pode ajudar mais do que outro curso."
+ ],
+ "perfil": [
+  [
+   "Toque em 1 ou 2 perfis que combinam com a sua rotina, ou responda às 3 perguntas.",
+   "Veja por onde começar e quais ferramentas e prompts usar.",
+   "Troque quando quiser: o perfil muda com a rotina e com a matéria."
+  ],
+  "Use o formato preferido para o primeiro contato com o assunto. Depois, faça questões, revise em dias diferentes e anote os erros, seja qual for o perfil.",
+  "Você estuda no ônibus e escolheu Áudio. Ouve o resumo na ida, responde em voz alta nas pausas e, à noite, resolve 10 questões do mesmo assunto."
+ ],
+ "erros": [
+  [
+   "Anote a questão que errou, ou envie os erros direto da correção do simulado.",
+   "Escolha o motivo e escreva a regra certa em uma frase.",
+   "Volte no dia marcado e refaça sem olhar a regra.",
+   "Toque em Acertei ou Errei."
+  ],
+  "O motivo diz o que fazer: não sabia pede teoria, confundi pede comparação entre conceitos, li errado pede atenção ao comando e faltou tempo pede treino com relógio.",
+  "Você confundiu revogação com anulação. Anote: “Revogação é por conveniência, anulação é por ilegalidade”. Amanhã a questão volta para você refazer."
+ ],
+ "mistura": [
+  [
+   "Marque T no Edital nos assuntos que já estudou.",
+   "Escolha a quantidade e toque em Sortear treino.",
+   "Resolva uma questão de cada assunto, na ordem da lista.",
+   "Marque o resultado e salve no registro."
+  ],
+  "Na prova, as matérias vêm misturadas e você precisa reconhecer o tipo de problema. Use depois de aprender a teoria, e principalmente em matemática e raciocínio lógico.",
+  "Em vez de 10 questões seguidas de porcentagem, faça uma de porcentagem, uma de regra de três, uma de juros e volte ao começo."
+ ],
+ "painel": [
+  [
+   "Anote questões e acertos no Registro.",
+   "Abra o painel uma vez por semana.",
+   "Veja a matéria mais fraca e ajuste o cronograma."
+  ],
+  "Decida pelo número, não pela impressão. Com menos de 20 questões em uma matéria, o percentual ainda diz pouco.",
+  "Se Português está em 82% e Raciocínio Lógico em 54%, passe um bloco da semana de Português para Raciocínio Lógico."
+ ],
+ "redacao": [
+  [
+   "Escreva o tema e ajuste o tempo e o limite de linhas do edital.",
+   "Inicie o tempo e escreva sem consultar nada.",
+   "Confira cada item da lista com sinceridade.",
+   "Copie com o prompt de correção e cole na sua IA."
+  ],
+  "Avalie o próprio texto antes de pedir correção. Depois, reescreva só o parágrafo mais fraco. A nota da IA é uma estimativa.",
+  "Com limite de 30 linhas, tente 4 parágrafos: introdução com tese, dois de argumento e conclusão, com cerca de 7 linhas cada."
+ ]
+}
