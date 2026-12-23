@@ -70,3 +70,8 @@
   *, ::before, ::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
   .revela { opacity: 1; translate: none; }
 }
+
+/* No celular, com o relógio ligado, o topo mostra o símbolo e o tempo; o nome fica só para leitores de tela. */
+@media (max-width: 480px) {
+  header:has(.tempo-topo) .marca-nome { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+}
