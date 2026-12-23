@@ -28,6 +28,26 @@ Durante uma semana, anote para onde vai o seu tempo. Depois, separe em três tip
 | Sábado | 2 horas | Questões e simulado curto |
 | Domingo | 30 minutos | Revisão e plano da semana |
 
+### E se a escala muda toda semana?
+
+Quem trabalha por plantão ou em turnos não consegue marcar “toda terça às 19h”. Nesse caso, planeje por tipo de dia:
+
+- **Dia de trabalho:** 20 a 30 minutos de revisão ou de questões já conhecidas.
+- **Dia depois do plantão noturno:** descanso. Se sobrar energia, só áudio.
+- **Dia de folga:** dois blocos de matéria nova, com pausa entre eles.
+
+No começo do mês, pegue a escala e conte quantos dias de cada tipo você terá. Com 15 dias de trabalho, 5 de recuperação e 10 de folga, por exemplo, seriam 15 blocos curtos e 20 blocos fortes. Esse é o seu mês real, e é nele que o conteúdo precisa caber.
+
+### Quantas horas faltam até a prova?
+
+A conta ajuda a cortar o que não cabe. Com seis horas por semana e 16 semanas até a prova, são 96 horas. Tirando um quarto para revisões e simulados, sobram 72 horas de conteúdo novo.
+
+Se o edital tem oito matérias, dividir por igual dá nove horas para cada uma. Fica mais útil dar 15 horas às duas de maior peso e distribuir as 42 restantes entre as outras seis, sete horas para cada. Algumas ficarão no básico, e isso é uma escolha consciente.
+
+### No trabalho, com cuidado
+
+Dez questões no horário de almoço funcionam para muita gente. Só não use o computador ou o tempo da empresa sem saber se pode. Perder o emprego que paga a inscrição atrapalha mais do que dez questões a menos.
+
 ### Para o plano sobreviver
 
 1. Deixe o material aberto na página certa na noite anterior.

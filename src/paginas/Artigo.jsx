@@ -1,6 +1,6 @@
 // Um artigo: o texto vem de src/artigos/ em Markdown simples (títulos, listas, tabelas, links e negrito).
 import { ArrowRight, ChevronLeft, Square } from 'lucide-react';
-import { Anuncio, Moldura, Notebooks } from '../pecas/Pagina.jsx';
+import { Anuncio, Moldura } from '../pecas/Pagina.jsx';
 import { ARTIGOS, PAGINAS } from '../ferramentas.js';
 import { Elo } from '../rotas.jsx';
 
@@ -37,6 +37,5 @@ export default function Artigo({ id, texto }) {
     <section className="mt-10"><h2 className="text-xl font-bold">Coloque em prática</h2><ul className="mt-3 grid gap-3 sm:grid-cols-2">{a.usar.map(k => { const P = PAGINAS[k]; return <li key={k}><Elo para={k} className="flex h-full items-center gap-4 rounded-2xl border border-line bg-sheet p-4 transition hover:border-pen"><P.i aria-hidden className="size-7 shrink-0 text-pen" strokeWidth={1.6} /><span><strong className="block font-semibold">{P.t}</strong><span className="text-sm text-soft">{P.d}</span></span></Elo></li>; })}</ul></section>
     <section className="mt-10"><h2 className="text-xl font-bold">Leia também</h2><ul className="mt-2">{a.leia.map(k => <li key={k}><Elo para={k} className="flex min-h-14 items-center gap-3 border-b border-line py-3 font-medium hover:text-pen"><span className="flex-1">{ARTIGOS[k].t}</span><ArrowRight aria-hidden className="size-5 shrink-0 text-soft" /></Elo></li>)}</ul></section>
     <Anuncio />
-    <Notebooks className="mt-12" />
   </Moldura>;
 }

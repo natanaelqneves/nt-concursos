@@ -23,6 +23,8 @@ Só para quem for mexer no código em um computador. Precisa do Node 22.12 ou ma
   - `spotify`: link da playlist.
 - Artigos: um texto em `src/artigos/` e uma entrada em `src/dados/artigos.json` (`t` título, `d` descrição, `g` assunto, `data`, `min` de leitura, `usar` ferramentas, `leia` outros artigos). Ao conferir de novo um texto, acrescentar `"revisado": "AAAA-MM-DD"`.
 - `src/ferramentas.js`: páginas, menu, temas e notebooks do carrossel. Foto de notebook: arquivo em `publico-fixo/notebooks/` e caminho no campo `foto` (usar `arquivo()` de `config.js`).
+- `src/dados/mais.json`: exemplo resolvido (`t` título, `p` parágrafos) e perguntas frequentes (`f`) de cada ferramenta.
+- Notebooks afiliados: aparecem só em Materiais. O código do AdSense não entra em Contato, Privacidade, Backup nem na página de erro (`montar.js`).
 - `src/dados/`: prompts, guias, estudos com fontes, perfis, planilhas e materiais (para ativar um afiliado, acrescentar `url` e `loja`).
 - Identidade: `src/marca/icone.svg` ou `icone.png` (só um; quadrado, fundo transparente ou verde) aparece no topo e na aba do navegador. Em `publico-fixo/marca/`: `icone-180.png` (atalho do celular) e `compartilhar.png` (1200x630, WhatsApp e redes). Trocar os arquivos e montar de novo.
 - Cor padrão: verde escuro da marca, #0b6e4f; destaques em #5fd3a6 (`:root` em `src/estilo.css`).

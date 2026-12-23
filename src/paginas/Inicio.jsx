@@ -6,7 +6,6 @@ import RESUMOS from '../dados/apostilas.json';
 import PROMPTS from '../dados/prompts.json';
 import { Revela, cx, estiloBotao } from '../pecas/base.jsx';
 import FolhaResposta from '../pecas/FolhaResposta.jsx';
-import { Notebooks } from '../pecas/Pagina.jsx';
 import { CartoesPerfil, PERFIS } from '../pecas/Perfis.jsx';
 import { BotaoTocar, Onda } from '../pecas/Player.jsx';
 import { arquivo } from '../config.js';
@@ -82,5 +81,5 @@ function ContaGratis() {
   return <section className="border-y border-line bg-side py-16 sm:py-20"><Revela className="miolo flex flex-wrap items-center gap-x-10 gap-y-6"><Cloud aria-hidden className="size-16 text-pen" strokeWidth={1.3} /><div className="min-w-64 flex-1"><H2>Comece no celular, continue no computador</H2><p className="mt-3 max-w-xl text-lg text-soft">Com a conta grátis, seu progresso fica salvo e aparece em qualquer aparelho em que você entrar.</p></div><Elo para="conta" className={cx(estiloBotao.cheio, 'min-h-13 px-6 text-lg')}>Criar conta grátis</Elo></Revela></section>;
 }
 export default function Inicio() {
-  return <><Entrada /><Evidencia /><UmDia /><Todas /><Perfis /><Som /><Baixar /><Leituras />{VISIVEL && <ContaGratis />}<Notebooks className="miolo py-16 sm:py-24" /></>;
+  return <><Entrada /><Evidencia /><UmDia /><Todas /><Perfis /><Som /><Baixar /><Leituras />{VISIVEL && <ContaGratis />}</>;
 }

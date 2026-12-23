@@ -22,6 +22,32 @@ Quem já trabalhou com atendimento, contas, contratos ou equipes reconhece na pr
 - **Mudança de cidade.** Veja onde estão as vagas e converse com a família antes da inscrição.
 - **Rotina.** Se há filhos, pais idosos ou problema de saúde, monte o cronograma com as horas que sobram de verdade.
 
+### Como aproveitar o que você já sabe
+
+Antes de escolher o edital, faça uma lista com as tarefas que já executou no trabalho e procure onde elas aparecem nos conteúdos. Alguns exemplos:
+
+| Você já trabalhou com | Matérias em que isso ajuda |
+| --- | --- |
+| Atendimento ao público | Atendimento, ética no serviço público, redação oficial |
+| Compras, estoque ou vendas | Administração, noções de materiais, matemática |
+| Contas da casa ou da empresa | Matemática financeira, contabilidade básica |
+| Liderança de equipe | Administração geral, gestão de pessoas |
+| Computador no dia a dia | Informática, planilhas, segurança da informação |
+
+A experiência não substitui o estudo, porque a prova cobra o termo exato da lei ou do autor. Mas ela dá um exemplo concreto para cada conceito, e isso facilita a memória.
+
+### Um começo realista
+
+Se você está há muitos anos sem estudar, tente este primeiro mês:
+
+1. Escolha só duas matérias: Português e a mais próxima do seu trabalho.
+2. Estude 30 minutos por dia, em cinco dias da semana.
+3. Use letra maior e boa luz. Cansaço na vista parece falta de concentração.
+4. No fim de cada semana, resolva 20 questões e anote o que errou.
+5. No fim do mês, escolha o cargo com base no que rendeu melhor.
+
+Começar pelo cargo é tentador, mas quatro semanas de estudo mostram melhor do que qualquer teste quanto tempo você tem e de que matérias gosta.
+
 ### Se a memória parece pior
 
 Troque a releitura por perguntas. Feche o material, tente explicar o assunto em voz alta e confira depois. Repita dias mais tarde. Essa técnica serve para qualquer idade.

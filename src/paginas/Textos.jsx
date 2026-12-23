@@ -12,12 +12,17 @@ const Texto = ({ id, children }) => <Moldura><h1 className="text-3xl font-bold t
 
 export const sobre = () => <Texto id="sobre">
     <p>O NT Concursos reúne ferramentas grátis para quem estuda para concursos públicos: simulado, revisões, flashcards, caderno de erros, treino de redação, prompts de IA, checklist do edital, cronograma, pomodoro com som, calculadora de nota e registro de estudos.</p>
+    <h2>Para quem é</h2>
+    <p>Para quem estuda por conta própria, trabalha durante o dia ou não pode pagar várias plataformas. As ferramentas funcionam no celular, sem cadastro obrigatório, e os dados que você preenche ficam no seu navegador.</p>
     <h2>Somos independentes</h2>
-    <p>O site não é banca examinadora nem órgão público e não representa nenhum deles. Para inscrição, datas e regras, vale sempre o edital oficial.</p>
+    <p>O NT Concursos é um projeto brasileiro independente. O site não é banca examinadora nem órgão público e não representa nenhum deles. Para inscrição, datas e regras, vale sempre o edital oficial.</p>
     <h2>Como o conteúdo é feito</h2>
-    <p>Os textos e as ferramentas são criados com ajuda de inteligência artificial e podem conter erros. Os artigos trazem os links das fontes e a data em que foram conferidos; os relatos vêm de reportagens e depoimentos públicos. Encontrou algum? Avise pela <Elo para="contato">página de contato</Elo>.</p>
+    <p>Os textos e as ferramentas são criados com ajuda de inteligência artificial e podem conter erros. Por isso, seguimos algumas regras:</p>
+    <ul><li>leis, prazos e números trazem o link da fonte, de preferência oficial;</li><li>cada artigo mostra a data em que as fontes foram conferidas;</li><li>os relatos de aprovados vêm de reportagens e depoimentos públicos, com link;</li><li>exemplos criados para explicar uma conta ou uma regra são apresentados como exemplos;</li><li>quando não encontramos uma informação confiável, dizemos isso no texto.</li></ul>
+    <h2>Encontrou um erro?</h2>
+    <p>Avise pela <Elo para="contato">página de contato</Elo>, com o endereço da página e o trecho. Se o erro se confirmar na fonte, o texto é corrigido.</p>
     <h2>Como o site se mantém</h2>
-    <p>O uso é grátis. O site pode exibir anúncios e links de afiliados, sempre identificados. Uma compra por link de afiliado pode gerar comissão para o site, sem custo extra para você.</p>
+    <p>O uso é grátis. O site pode exibir anúncios e links de afiliados, sempre identificados. Uma compra por link de afiliado pode gerar comissão para o site, sem custo extra para você. Isso não muda o conteúdo dos artigos, e os links de produtos ficam na página de materiais.</p>
     <h2>Direitos</h2>
     <p>Textos, ferramentas, apostilas e planilhas são do NT Concursos. Marcas citadas, como as de bancas, lojas e aplicativos de IA, pertencem aos seus donos e aparecem só para identificação.</p>
     {!TESTE && <p>A letra Onest, os ícones Lucide e as bibliotecas do site têm <a href="/licencas.txt">licenças abertas</a>.</p>}
