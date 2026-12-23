@@ -1,0 +1,7 @@
+{
+  "name": "ntconcursos",
+  "main": "servidor/worker.js",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./publico", "binding": "ASSETS", "run_worker_first": ["/api/*"], "not_found_handling": "404-page" },
+  "triggers": { "crons": ["17 6 * * *"] }
+}

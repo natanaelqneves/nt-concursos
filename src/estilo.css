@@ -1,0 +1,72 @@
+@import "tailwindcss" source("./");
+@font-face { font-family: "Onest"; font-style: normal; font-display: swap; font-weight: 100 900; src: url("@fontsource-variable/onest/files/onest-latin-wght-normal.woff2") format("woff2"); }
+
+:root { color-scheme: dark; --bg:#08110e; --sheet:#0f1b17; --side:#0b1613; --ink:#eef5f2; --soft:#a3b5ae; --line:#24382f; --tint:#10291f; --pen:#5fd3a6; --onpen:#06281c; --btn:#0b7a57; --onbtn:#fff; --fill:#0b6e4f; --glow:#155340; --bad:#ff9d94; --mk:#f0c46a; }
+:root[data-tema=noite] { --bg:#0a0a10; --sheet:#13131c; --side:#0f0f17; --ink:#f4f3f9; --soft:#aaa8ba; --line:#2b2a3a; --tint:#1f1936; --pen:#b49cff; --onpen:#170b38; --btn:#7a48ee; --onbtn:#fff; --fill:#2c1a68; --glow:#3b2391; --bad:#ff9d94; --mk:#ffd166; }
+:root[data-tema=verde], :root[data-tema=azul], :root[data-tema=vinho] { color-scheme: light; --bg:#fff; --sheet:#fff; --ink:#1b1f24; --soft:#59636e; --line:#d3d9dd; --onpen:#fff; --bad:#b3261e; --mk:#8a5200; }
+:root[data-tema=verde] { --side:#f6faf8; --tint:#e6f4ee; --pen:#0b6e4f; --btn:#0b6e4f; --fill:#0b6e4f; --glow:#c5e8da; }
+:root[data-tema=azul] { --side:#f5f8fc; --tint:#e7f0fb; --pen:#1554a8; --btn:#1554a8; --fill:#1554a8; --glow:#c6dcf7; }
+:root[data-tema=vinho] { --side:#fdf7f8; --tint:#fbeaee; --pen:#8e1f3c; --btn:#8e1f3c; --fill:#8e1f3c; --glow:#f3cdd6; }
+:root[data-tema=sepia] { color-scheme: light; --bg:#f6eedd; --sheet:#fcf7ea; --side:#efe4cb; --ink:#3a2e1f; --soft:#6a5940; --line:#d6c5a2; --tint:#ebddbd; --pen:#74450f; --onpen:#fff; --btn:#74450f; --fill:#74450f; --glow:#e3cf9f; --bad:#b3261e; --mk:#8a5200; }
+:root[data-tema=contraste] { --bg:#000; --sheet:#000; --side:#000; --ink:#fff; --soft:#e4e4e4; --line:#fff; --tint:#1d1d1d; --pen:#ffe100; --onpen:#000; --btn:#ffe100; --onbtn:#000; --fill:#1d1d1d; --glow:#000; --bad:#ffb3ab; --mk:#ffb84d; }
+
+@theme inline {
+  --font-sans: "Onest", system-ui, sans-serif;
+  --color-*: initial;
+  --color-bg: var(--bg); --color-sheet: var(--sheet); --color-side: var(--side); --color-ink: var(--ink); --color-soft: var(--soft); --color-line: var(--line);
+  --color-tint: var(--tint); --color-pen: var(--pen); --color-onpen: var(--onpen); --color-btn: var(--btn); --color-onbtn: var(--onbtn); --color-fill: var(--fill);
+  --color-glow: var(--glow); --color-bad: var(--bad); --color-mk: var(--mk); --color-white: #fff; --color-black: #000;
+  /* Folha de respostas: papel e caneta não mudam com o tema. */
+  --color-papel: #f8f4e9; --color-tinta: #17231e; --color-caneta: #0b5c42; --color-traco: #9dbcae;
+  --breakpoint-xs: 26rem;
+}
+
+@layer base {
+  html { background: var(--bg); color: var(--ink); -webkit-text-size-adjust: 100%; scroll-padding-top: 5rem; }
+  body { min-height: 100dvh; line-height: 1.55; overflow-wrap: anywhere; }
+  h1, h2, h3 { text-wrap: balance; line-height: 1.15; }
+  button, summary, label:has(input[type=checkbox]), label:has(input[type=radio]) { cursor: pointer; }
+  button:disabled { cursor: not-allowed; opacity: .5; }
+  :focus-visible { outline: 3px solid var(--pen); outline-offset: 2px; }
+  summary { list-style: none; } summary::-webkit-details-marker { display: none; }
+  input[type=checkbox], input[type=radio], input[type=range] { accent-color: var(--btn); }
+  ::selection { background: var(--btn); color: var(--onbtn); }
+}
+@utility campo {
+  width: 100%; min-width: 0; min-height: 2.75rem; border-radius: .625rem; border: 1px solid var(--line); background: var(--bg); color: var(--ink); padding: .5rem .75rem; font-size: 1rem;
+  &:hover { border-color: var(--soft); }
+  &::placeholder { color: var(--soft); opacity: .75; }
+}
+@utility artigo {
+  line-height: 1.7;
+  & > * + * { margin-top: 1rem; }
+  & h2 { margin-top: 2.25rem; font-size: 1.375rem; font-weight: 700; }
+  & a { color: var(--pen); text-decoration: underline; text-underline-offset: 4px; }
+  & ul { list-style: disc; padding-left: 1.25rem; } & ol { list-style: decimal; padding-left: 1.5rem; }
+  & li + li { margin-top: .5rem; } & li::marker { color: var(--pen); font-weight: 600; }
+  & ul.lista { list-style: none; padding-left: 0; }
+  & table { width: 100%; border-collapse: collapse; } & th { text-align: left; }
+  & th, & td { padding: .75rem 1rem .75rem 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+  /* No celular cada linha da tabela vira um bloco, sem rolagem para o lado. */
+  @media (width < 40rem) {
+    & thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    & table, & tbody, & tr, & td { display: block; }
+    & tr { padding-block: .875rem; border-bottom: 1px solid var(--line); }
+    & td { padding: 0; border: 0; } & td + td { margin-top: .375rem; }
+    & td:first-child { font-weight: 700; }
+    & td + td::before { content: attr(data-r) ": "; color: var(--soft); }
+  }
+}
+@utility miolo { width: 100%; max-width: 72rem; margin-inline: auto; padding-inline: clamp(1rem, 4vw, 2rem); }
+
+/* Entrada das seções conforme a rolagem. A classe só é aplicada depois que a página carrega e só no que ainda não apareceu. */
+.revela { opacity: 0; translate: 0 24px; }
+.revelado { transition: opacity .6s ease-out, translate .6s cubic-bezier(.2,.7,.2,1); transition-delay: var(--espera, 0ms); }
+.marcada { animation: marcar .28s cubic-bezier(.3,1.5,.6,1); }
+@keyframes marcar { from { scale: .55; } }
+@keyframes onda { from { scale: 1 .25; } to { scale: 1 1; } }
+.onda { transform-origin: bottom; animation: onda .7s ease-in-out infinite alternate; }
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  .revela { opacity: 1; translate: none; }
+}

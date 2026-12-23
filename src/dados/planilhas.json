@@ -1,0 +1,155 @@
+[
+ {
+  "n": "Cronograma semanal de estudos",
+  "d": "Você informa suas horas e matérias, e a semana sai montada.",
+  "f": "nt-cronograma-semanal.xlsx",
+  "q": "Divide as horas que você tem na semana entre as matérias do edital. Quem pesa mais na prova, ou é mais difícil para você, aparece mais vezes.",
+  "u": [
+   "Na aba Dados, escreva o concurso, a data da prova e quantos minutos dura cada bloco de estudo.",
+   "Informe quantas horas você tem em cada dia. Use horas reais, já descontando trabalho, transporte e descanso. No dia de folga, coloque 0.",
+   "Liste até 12 matérias. Dê uma nota de 1 a 5 para o peso na prova e outra de 1 a 5 para a sua dificuldade.",
+   "Abra a aba Semana. Ela já está montada, com até 10 blocos por dia.",
+   "Ao terminar um bloco, escolha Sim na coluna ao lado da matéria.",
+   "Quer trocar uma matéria de lugar? Digite o nome dela por cima. Só aquele bloco deixa de ser automático.",
+   "No começo da semana seguinte, apague os Sim e comece de novo."
+  ],
+  "e": [
+   "Peso: olhe no edital quantas questões cada matéria tem e quanto valem. A que decide mais pontos recebe 5.",
+   "Dificuldade: use seu percentual de acertos, não a impressão. Abaixo de 50% de acertos, coloque 4 ou 5.",
+   "Alternar matérias no mesmo dia cansa menos e obriga você a lembrar de conteúdos diferentes. Por isso a planilha evita repetir a mesma matéria em blocos seguidos.",
+   "Em cada bloco, reserve a parte final para resolver questões do que acabou de ler.",
+   "No domingo, veja o percentual cumprido. Abaixo de 70% por duas semanas, diminua as horas: um plano menor e cumprido rende mais."
+  ],
+  "c": [
+   "Os dados que já vêm preenchidos são só exemplo. Troque o conteúdo das células amarelas pelo seu.",
+   "Se sobrar menos tempo que um bloco inteiro no dia, ele não entra na conta. Diminua a duração do bloco para aproveitar."
+  ]
+ },
+ {
+  "n": "Controle de revisões",
+  "d": "Anote o que estudou e veja todo dia o que precisa revisar.",
+  "f": "nt-controle-de-revisoes.xlsx",
+  "q": "Marca a data das suas revisões e avisa o que está atrasado, o que é para hoje e o que vem nos próximos 7 dias.",
+  "u": [
+   "Terminou de estudar um assunto? Na aba Revisoes, escreva a data, a matéria e o assunto em uma linha nova.",
+   "As três datas de revisão aparecem sozinhas. O padrão é 1, 7 e 30 dias depois do estudo.",
+   "Todo dia, abra a aba Hoje antes de começar matéria nova. As revisões mais atrasadas vêm primeiro.",
+   "Ao revisar, volte à aba Revisoes, na linha indicada, e escolha Sim em Feita.",
+   "Para mudar os intervalos, troque os três números amarelos no topo da aba Revisoes."
+  ],
+  "e": [
+   "Revisar em dias espaçados ajuda a manter o conteúdo por mais tempo do que reler tudo de uma vez na véspera.",
+   "Primeira revisão, 1 dia depois: feche o material e escreva o que lembra. Só depois confira.",
+   "Segunda revisão, 7 dias depois: resolva de 5 a 10 questões do assunto.",
+   "Terceira revisão, 30 dias depois: resolva questões misturadas com outras matérias e releia só o que errou.",
+   "Comece o dia pelas revisões e limite a uns 30% do seu tempo, para não travar a matéria nova.",
+   "Prova perto? Use intervalos menores, como 1, 4 e 10 dias."
+  ],
+  "c": [
+   "Os exemplos usam datas que mudam sozinhas, só para mostrar os avisos. Os dados que já vêm preenchidos são só exemplo. Troque o conteúdo das células amarelas pelo seu.",
+   "Digite a data completa, como 23/12/2026.",
+   "Cabem 300 assuntos. A aba Hoje mostra até 40 revisões por vez."
+  ]
+ },
+ {
+  "n": "Checklist do edital",
+  "d": "Transforme o edital em lista e saiba o que falta estudar primeiro.",
+  "f": "nt-checklist-do-edital.xlsx",
+  "q": "Mostra quanto do edital você já cobriu e qual matéria deve vir primeiro, considerando quantas questões ela tem na prova.",
+  "u": [
+   "Na aba Painel, liste as matérias do edital (até 15) e quantas questões cada uma tem na prova.",
+   "Na aba Edital, copie o conteúdo programático: um assunto por linha, com a matéria ao lado.",
+   "Escolha Sim em Teoria quando terminar de estudar, em Questões quando resolver um bom número delas e em Revisão quando revisar.",
+   "Se quiser, anote seu percentual de acertos no assunto, como 70%.",
+   "Volte ao Painel. A coluna Estude nesta ordem indica por onde continuar."
+  ],
+  "e": [
+   "Baixou o edital? Monte esta lista antes de abrir qualquer aula. Ela evita estudar o que não cai.",
+   "Quebre assuntos grandes. \"Direitos fundamentais\" rende mais dividido em direitos individuais, sociais e políticos.",
+   "Assunto só conta como pronto com teoria, questões e revisão. Ler uma vez não basta.",
+   "Percentual de acertos abaixo de 60% em assunto marcado como pronto? Apague o Sim da teoria e volte a ele.",
+   "Um concurso novo com matérias parecidas? Faça uma cópia do arquivo e aproveite o que já marcou."
+  ],
+  "c": [
+   "Os dados que já vêm preenchidos são só exemplo. Troque o conteúdo das células amarelas pelo seu.",
+   "Escreva a matéria na aba Edital igual ao Painel. Use a lista da célula para não errar.",
+   "Se o edital não informar as questões por matéria, repita o mesmo número em todas.",
+   "Saiu retificação do edital? Confira de novo a lista de assuntos."
+  ]
+ },
+ {
+  "n": "Registro de horas e questões",
+  "d": "Anote cada sessão e veja sua evolução por semana e por matéria.",
+  "f": "nt-registro-de-horas-e-questoes.xlsx",
+  "q": "Guarda quanto você estudou e quantas questões acertou. O painel mostra se a semana bateu a meta e quais matérias estão puxando sua nota para baixo.",
+  "u": [
+   "Na aba Painel, ajuste suas metas da semana e a lista de matérias (até 15).",
+   "Terminou uma sessão? Na aba Registro, escreva a data, a matéria, o tipo de estudo e os minutos.",
+   "Se resolveu questões, anote quantas fez e quantas acertou.",
+   "Abra o Painel para ver a semana atual, os gráficos das últimas 8 semanas e a situação de cada matéria."
+  ],
+  "e": [
+   "Anote na hora, logo que terminar. Registrar de memória no fim da semana costuma inflar as horas.",
+   "Conte só o tempo de estudo de verdade. O pomodoro do site ajuda a medir.",
+   "Matéria com a etiqueta Reforçar: volte à teoria dos assuntos errados antes de fazer mais questões.",
+   "Muitas horas e poucas questões é sinal de estudo passivo. Troque parte da leitura por exercícios.",
+   "Todo domingo, use o painel para corrigir o cronograma: mais blocos para o que está abaixo da meta."
+  ],
+  "c": [
+   "Os exemplos usam datas que mudam sozinhas, só para dar vida aos gráficos. Os dados que já vêm preenchidos são só exemplo. Troque o conteúdo das células amarelas pelo seu.",
+   "Com menos de 20 questões em uma matéria, o percentual ainda diz pouco. Por isso ela aparece como Poucas questões.",
+   "Cabem 1.000 registros. A semana vai de segunda a domingo."
+  ]
+ },
+ {
+  "n": "Calculadora de nota e simulados",
+  "d": "Calcule sua nota líquida, compare com o corte e guarde seus simulados.",
+  "f": "nt-calculadora-de-nota.xlsx",
+  "q": "Calcula a nota da prova ou do simulado, inclusive quando uma errada desconta uma certa, e mostra quanto falta para a nota de corte.",
+  "u": [
+   "Na aba Nota, escolha o tipo de prova: Múltipla escolha ou Certo ou errado.",
+   "Em Certo ou errado, confira no edital quanto cada erro desconta. O valor 1 significa que uma errada anula uma certa.",
+   "Preencha as matérias, o número de questões, quanto vale cada uma, seus acertos e seus erros. As questões em branco são calculadas.",
+   "Se o edital exigir mínimo por matéria ou no total, escreva os percentuais.",
+   "Informe a nota de corte que você quer alcançar. O resultado mostra os pontos que faltam.",
+   "Guarde o resultado na aba Simulados para ver sua evolução no gráfico."
+  ],
+  "e": [
+   "Depois de cada simulado, olhe primeiro as matérias Abaixo do mínimo. Elas eliminam mesmo com nota total boa.",
+   "Teste cenários: aumente 2 acertos em uma matéria e veja o efeito na nota. Isso mostra onde o esforço rende mais.",
+   "Use a aba Chute para decidir se vale responder na dúvida ou deixar em branco.",
+   "Para a nota de corte, pesquise o resultado final do último concurso do mesmo órgão e cargo, e mire um pouco acima.",
+   "Faça simulados com intervalo regular, por exemplo a cada 15 dias, no mesmo tempo da prova real."
+  ],
+  "c": [
+   "Os dados que já vêm preenchidos são só exemplo. Troque o conteúdo das células amarelas pelo seu.",
+   "As regras mudam de edital para edital: desconto por erro, peso, mínimos e arredondamento. O edital sempre vale mais que esta planilha.",
+   "A nota é uma estimativa. Só o resultado da banca é oficial."
+  ]
+ },
+ {
+  "n": "Caderno de erros",
+  "d": "Registre cada questão errada, descubra o motivo e refaça na data certa.",
+  "f": "nt-caderno-de-erros.xlsx",
+  "q": "Organiza as questões que você errou, mostra o motivo que mais se repete e avisa o dia de refazer cada uma.",
+  "u": [
+   "Na aba Painel, ajuste a lista de matérias (até 15) e em quantos dias quer refazer as questões. O padrão é 7.",
+   "Errou uma questão? Na aba Erros, anote a data, a prova ou o link, a matéria, o assunto e o motivo.",
+   "Escreva a regra certa em uma frase, com suas palavras.",
+   "Quando a situação mudar para Refazer, resolva a questão de novo sem olhar a anotação.",
+   "Em Acertou ao refazer, escolha Sim ou Não. O Painel mostra o que mais derruba você."
+  ],
+  "e": [
+   "Anote também a questão que acertou no chute. Ela é um erro que ainda não apareceu.",
+   "Não copie o enunciado inteiro. O que ensina é o motivo do erro e a regra certa.",
+   "Olhe o motivo mais frequente e siga a orientação ao lado dele. Falta de atenção não se resolve com mais teoria.",
+   "Na semana da prova, leia a coluna Regra certa. Ela vira um resumo feito dos seus pontos fracos.",
+   "Errou de novo ao refazer? Volte à teoria e inclua o assunto no controle de revisões."
+  ],
+  "c": [
+   "Os exemplos usam datas que mudam sozinhas. Os dados que já vêm preenchidos são só exemplo. Troque o conteúdo das células amarelas pelo seu.",
+   "Escolha o motivo pela lista, para a contagem funcionar.",
+   "Cabem 500 questões."
+  ]
+ }
+]

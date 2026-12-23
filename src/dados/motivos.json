@@ -1,0 +1,27 @@
+[
+ [
+  "",
+  "Escolher motivo",
+  ""
+ ],
+ [
+  "sabia",
+  "Não sabia o conteúdo",
+  "Volte à teoria desse assunto antes de fazer mais questões."
+ ],
+ [
+  "confundi",
+  "Confundi conceitos",
+  "Compare os conceitos lado a lado e escreva a diferença em uma frase."
+ ],
+ [
+  "li",
+  "Li errado",
+  "Sublinhe o comando e palavras como “exceto”, “incorreta” e “somente”."
+ ],
+ [
+  "tempo",
+  "Faltou tempo",
+  "Treine com relógio e pule o que travar por mais de 3 minutos."
+ ]
+]

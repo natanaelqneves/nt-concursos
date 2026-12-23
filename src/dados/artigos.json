@@ -1,0 +1,148 @@
+{
+ "cada-um-no-seu-tempo": {
+  "t": "Cada concurseiro passa no seu tempo",
+  "d": "Compare-se menos: por que cada concurseiro passa em um prazo diferente e o que medir enquanto a aprovação não vem.",
+  "g": "Para não desistir",
+  "data": "2026-12-23",
+  "min": 2,
+  "usar": [
+   "registro",
+   "painel"
+  ],
+  "leia": [
+   "reprovei-de-novo",
+   "estudar-trabalhando"
+  ]
+ },
+ "reprovei-de-novo": {
+  "t": "Reprovei de novo: o que mudar antes da próxima prova",
+  "d": "Como usar a última prova para descobrir onde você perde pontos e mudar o plano antes da próxima.",
+  "g": "Para não desistir",
+  "data": "2026-12-23",
+  "min": 2,
+  "usar": [
+   "erros"
+  ],
+  "leia": [
+   "cada-um-no-seu-tempo",
+   "voltar-a-estudar"
+  ]
+ },
+ "voltar-a-estudar": {
+  "t": "Como voltar a estudar depois de meses ou anos parado",
+  "d": "Um recomeço em quatro semanas para quem parou de estudar para concursos por meses ou anos.",
+  "g": "Para não desistir",
+  "data": "2026-12-23",
+  "min": 2,
+  "usar": [
+   "cronograma",
+   "revisoes"
+  ],
+  "leia": [
+   "isencao-da-taxa",
+   "estudar-trabalhando"
+  ]
+ },
+ "passar-no-primeiro-concurso": {
+  "t": "Dá para passar no primeiro concurso?",
+  "d": "Uma história real de aprovação na primeira tentativa e um plano simples para a sua primeira prova.",
+  "g": "Para escolher e planejar",
+  "data": "2026-12-23",
+  "min": 2,
+  "usar": [
+   "edital",
+   "simulado"
+  ],
+  "leia": [
+   "estudar-trabalhando",
+   "reprovei-de-novo"
+  ]
+ },
+ "estudar-trabalhando": {
+  "t": "Como estudar trabalhando o dia todo",
+  "d": "Como encontrar horas de estudo trabalhando o dia todo, com um exemplo de semana de seis horas.",
+  "g": "Para escolher e planejar",
+  "data": "2026-12-23",
+  "min": 2,
+  "usar": [
+   "pomodoro",
+   "registro"
+  ],
+  "leia": [
+   "cada-um-no-seu-tempo",
+   "voltar-a-estudar"
+  ]
+ },
+ "concurso-ou-faculdade": {
+  "t": "Terminei o ensino médio: concurso, faculdade ou os dois?",
+  "d": "Concurso, faculdade ou os dois: como escolher depois do ensino médio, com vagas e idades mínimas.",
+  "g": "Para escolher e planejar",
+  "data": "2026-12-23",
+  "min": 2,
+  "usar": [
+   "edital",
+   "apostilas"
+  ],
+  "leia": [
+   "limite-de-idade",
+   "passar-no-primeiro-concurso"
+  ]
+ },
+ "concurso-depois-dos-40-ou-50": {
+  "t": "Concurso depois dos 40 ou dos 50: ainda dá tempo",
+  "d": "O que a lei diz sobre idade, dados de aprovados e cuidados para quem começa depois dos 40 ou dos 50.",
+  "g": "Para escolher e planejar",
+  "data": "2026-12-23",
+  "min": 2,
+  "usar": [
+   "edital",
+   "cronograma"
+  ],
+  "leia": [
+   "limite-de-idade",
+   "voltar-a-estudar"
+  ]
+ },
+ "limite-de-idade": {
+  "t": "Limite de idade nos concursos: guia por carreira",
+  "d": "Tabela de idade mínima e máxima por carreira e a mudança para PM e Bombeiros.",
+  "g": "Para escolher e planejar",
+  "data": "2026-12-23",
+  "min": 2,
+  "usar": [
+   "edital"
+  ],
+  "leia": [
+   "concurso-depois-dos-40-ou-50",
+   "concurso-ou-faculdade"
+  ]
+ },
+ "isencao-da-taxa": {
+  "t": "Isenção da taxa de inscrição: quem tem direito e quais são os tipos",
+  "d": "Quem pode fazer concurso sem pagar: CadÚnico, doadores, estudantes, mesários e outros tipos de isenção.",
+  "g": "Para não pagar a inscrição",
+  "data": "2026-12-23",
+  "min": 3,
+  "usar": [
+   "edital"
+  ],
+  "leia": [
+   "como-pedir-isencao",
+   "voltar-a-estudar"
+  ]
+ },
+ "como-pedir-isencao": {
+  "t": "Como pedir a isenção da taxa, passo a passo",
+  "d": "Passo a passo para pedir a isenção da taxa de inscrição e o que fazer se o pedido for negado.",
+  "g": "Para não pagar a inscrição",
+  "data": "2026-12-23",
+  "min": 3,
+  "usar": [
+   "edital"
+  ],
+  "leia": [
+   "isencao-da-taxa",
+   "passar-no-primeiro-concurso"
+  ]
+ }
+}
