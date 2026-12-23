@@ -21,6 +21,29 @@ Pegue a última prova e marque cada erro com um destes motivos:
 
 O motivo que mais aparecer é a prioridade do próximo mês.
 
+### Exemplo: como ler uma prova perdida
+
+Suponha uma prova de 60 questões, com 34 acertos e 26 erros. Depois de marcar os motivos, você encontra:
+
+| Motivo | Erros | Parte do total |
+| --- | --- | --- |
+| Não sabia o assunto | 9 | 35% |
+| Sabia, mas confundi | 8 | 31% |
+| Li errado | 6 | 23% |
+| Faltou tempo | 3 | 12% |
+
+À primeira vista, falta estudar mais. Só que 14 dos 26 erros foram em assuntos que você já conhecia: oito por confusão e seis por leitura. Se metade deles virasse acerto, seriam 41 questões certas em vez de 34, sem nenhuma matéria nova.
+
+É por isso que “vou estudar mais” raramente é a melhor resposta. Nesse caso, o plano do mês seria comparar conceitos parecidos e treinar a leitura do comando.
+
+### Um plano de 30 dias a partir da prova
+
+1. **Dias 1 a 3.** Descanse e depois corrija a prova inteira, inclusive o que você acertou no chute.
+2. **Dias 4 a 10.** Volte à teoria só dos assuntos que mais apareceram em “não sabia”.
+3. **Dias 11 a 20.** Resolva questões novas desses assuntos e misture com os que você confundiu.
+4. **Dias 21 a 27.** Refaça as questões que errou na prova, sem olhar o gabarito.
+5. **Dias 28 a 30.** Faça outra prova da mesma banca e compare os motivos dos erros, não só a nota.
+
 ### Três perguntas antes da nova inscrição
 
 1. Este cargo combina com o que eu já sei ou me obriga a começar do zero?

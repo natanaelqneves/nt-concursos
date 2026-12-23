@@ -56,7 +56,9 @@ function cabeca(id) {
     `<meta name="theme-color" content="#08110e"><link rel="icon" href="/${icone}"><link rel="apple-touch-icon" href="/marca/icone-180.png"><link rel="preload" href="/${fonte}" as="font" type="font/woff2" crossorigin>`,
     ...partes(id).map(f => `<link rel="modulepreload" crossorigin href="/${f}">`),
     ARTIGOS[id] && dadosArtigo(id, url),
-    C.adsense_id && id !== '404' && `<meta name="google-adsense-account" content="${C.adsense_id}"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${C.adsense_id}" crossorigin="anonymous"></script>`,
+    C.adsense_id && id !== '404' && `<meta name="google-adsense-account" content="${C.adsense_id}">`,
+    // Sem código de anúncio nas páginas de aviso ou com pouco texto.
+    C.adsense_id && !['404', 'conta', 'contato', 'privacidade'].includes(id) && `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${C.adsense_id}" crossorigin="anonymous"></script>`,
   ].filter(Boolean).join('\n');
 }
 const registro = path.join(RAIZ, 'lastmod.json'), antes = fs.existsSync(registro) ? JSON.parse(fs.readFileSync(registro, 'utf8')) : {}, datas = {};

@@ -40,6 +40,27 @@ A lista tem só exemplos. Se o seu estado não aparece, procure por “isenção
 
 Em São Paulo, uma lei estadual prevê [redução de 50% a 100% da taxa](https://www.al.sp.gov.br/repositorio/legislacao/lei/2007/compilacao-lei-12782-20.12.2007.html) para estudantes que ganham menos de dois salários mínimos ou estão desempregados. As duas condições, estudo e renda, precisam aparecer juntas.
 
+### Como descobrir a regra do seu estado
+
+1. Pesquise “isenção taxa concurso lei estadual” com o nome do estado e abra só páginas da assembleia legislativa ou do governo.
+2. Confira se a lei ainda está em vigor e se foi alterada. O site da assembleia costuma ter o texto atualizado.
+3. Veja a quais concursos ela se aplica: do estado, das empresas estaduais ou também das universidades.
+4. Compare com o edital. Se a lei garante o direito e o edital não fala dele, envie a dúvida à banca antes do fim do prazo de isenção.
+
+### Qual tipo escolher quando você se encaixa em mais de um
+
+Prefira o que é mais fácil de provar dentro do prazo. Uma pessoa com CadÚnico atualizado e que também doa sangue, por exemplo, tende a ter menos trabalho com o CadÚnico: basta informar o NIS, enquanto a doação depende de certidão do hemocentro.
+
+| Tipo | O que costuma ser pedido | Quando providenciar |
+| --- | --- | --- |
+| CadÚnico | NIS e dados iguais aos do cadastro | Antes do edital |
+| Doador de medula | Laudo ou declaração da entidade | Assim que decidir concorrer |
+| Doador de sangue | Certidão com as datas das doações | Antes do edital |
+| Mesário | Declaração da Justiça Eleitoral | Depois da eleição |
+| Escola pública | Histórico ou declaração da escola | Antes do edital |
+
+A tabela mostra o que é mais comum. O edital é que define o documento aceito.
+
 ### E nos concursos da prefeitura?
 
 Vale a lei do município e o que o edital disser. Uma lei federal ou estadual não garante isenção em concurso municipal. Confira o edital e, na dúvida, pergunte à banca por escrito.

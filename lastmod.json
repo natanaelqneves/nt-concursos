@@ -1,90 +1,90 @@
 {
  "simulado": {
-  "k": "e235128b60",
+  "k": "7924e41b61",
   "d": "2026-12-23"
  },
  "revisoes": {
-  "k": "c8a88f5bd5",
+  "k": "c01c077d03",
   "d": "2026-12-23"
  },
  "flashcards": {
-  "k": "0088e8c0cd",
+  "k": "bbe69d8773",
   "d": "2026-12-23"
  },
  "erros": {
-  "k": "79d78169de",
+  "k": "4f36a053a8",
   "d": "2026-12-23"
  },
  "mistura": {
-  "k": "f987bc901a",
+  "k": "d198f80838",
   "d": "2026-12-23"
  },
  "redacao": {
-  "k": "b540d3dd36",
+  "k": "3425cbc6eb",
   "d": "2026-12-23"
  },
  "prompts": {
-  "k": "bc44ffc5c8",
+  "k": "eea0494d26",
   "d": "2026-12-23"
  },
  "perfil": {
-  "k": "b327571e77",
+  "k": "74b4f3c6da",
   "d": "2026-12-23"
  },
  "edital": {
-  "k": "7dd7a977c1",
+  "k": "cecc47d8e1",
   "d": "2026-12-23"
  },
  "cronograma": {
-  "k": "ffa0864aea",
+  "k": "8cc323e9e3",
   "d": "2026-12-23"
  },
  "pomodoro": {
-  "k": "b0311b2f83",
+  "k": "12e3e63fa1",
   "d": "2026-12-23"
  },
  "som": {
-  "k": "96a4c562bb",
+  "k": "915de6c0a2",
   "d": "2026-12-23"
  },
  "painel": {
-  "k": "52494b173b",
+  "k": "64e488c638",
   "d": "2026-12-23"
  },
  "registro": {
-  "k": "9578e0003e",
+  "k": "a71204b0d1",
   "d": "2026-12-23"
  },
  "nota": {
-  "k": "34e6b52c14",
+  "k": "907c98e3df",
   "d": "2026-12-23"
  },
  "apostilas": {
-  "k": "f55d3dfaa5",
+  "k": "9215764f76",
   "d": "2026-12-23"
  },
  "planilhas": {
-  "k": "79bedf132d",
+  "k": "018c818d26",
   "d": "2026-12-23"
  },
  "materiais": {
-  "k": "71adaef0a7",
+  "k": "1aa71d3ca7",
   "d": "2026-12-23"
  },
  "inicio": {
-  "k": "0f99dd7bfd",
+  "k": "7e7c3b75f0",
   "d": "2026-12-23"
  },
  "estudar": {
-  "k": "3e7d9d08f0",
+  "k": "acdfb4d087",
   "d": "2026-12-23"
  },
  "artigos": {
-  "k": "c24ac2760f",
+  "k": "3a8389a7d6",
   "d": "2026-12-23"
  },
  "sobre": {
-  "k": "c64ec8392f",
+  "k": "f3bb0c9504",
   "d": "2026-12-23"
  },
  "contato": {
@@ -96,43 +96,67 @@
   "d": "2026-12-23"
  },
  "cada-um-no-seu-tempo": {
-  "k": "bdb43bd05e",
+  "k": "8b3d484274",
   "d": "2026-12-23"
  },
  "reprovei-de-novo": {
-  "k": "702b64b61e",
+  "k": "3b56fdf2b9",
   "d": "2026-12-23"
  },
  "voltar-a-estudar": {
-  "k": "daf565ec58",
+  "k": "6751765471",
   "d": "2026-12-23"
  },
  "passar-no-primeiro-concurso": {
-  "k": "9b6c6b30fd",
+  "k": "a528589c76",
   "d": "2026-12-23"
  },
  "estudar-trabalhando": {
-  "k": "c5dc3a4728",
+  "k": "d326ddc81b",
   "d": "2026-12-23"
  },
  "concurso-ou-faculdade": {
-  "k": "c4826b5b5f",
+  "k": "851f641664",
   "d": "2026-12-23"
  },
  "concurso-depois-dos-40-ou-50": {
-  "k": "5ffecaafef",
+  "k": "c9f1a14170",
   "d": "2026-12-23"
  },
  "limite-de-idade": {
-  "k": "80dddf92da",
+  "k": "ccd3ca325a",
+  "d": "2026-12-23"
+ },
+ "como-ler-o-edital": {
+  "k": "800704182d",
+  "d": "2026-12-23"
+ },
+ "chutar-ou-deixar-em-branco": {
+  "k": "3147cb85f2",
+  "d": "2026-12-23"
+ },
+ "estudar-por-questoes": {
+  "k": "7557c6b41d",
+  "d": "2026-12-23"
+ },
+ "semana-da-prova": {
+  "k": "26854a3240",
+  "d": "2026-12-23"
+ },
+ "recurso-contra-gabarito": {
+  "k": "5008c3e963",
+  "d": "2026-12-23"
+ },
+ "cadastro-de-reserva": {
+  "k": "d8ee3131b3",
   "d": "2026-12-23"
  },
  "isencao-da-taxa": {
-  "k": "0884e3d8f7",
+  "k": "a65942748a",
   "d": "2026-12-23"
  },
  "como-pedir-isencao": {
-  "k": "89e6427ef8",
+  "k": "da21fd81de",
   "d": "2026-12-23"
  }
 }

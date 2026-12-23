@@ -46,7 +46,7 @@ export const RESSALVA = 'Os estudos avaliaram as técnicas, principalmente com e
 export const OUTRAS = {
   inicio: { t: 'NT Concursos: ferramentas grátis para estudar para concursos', d: `Simulado, revisões, flashcards, cronograma, pomodoro com som e mais. ${TOTAL} ferramentas grátis para concurseiros.` },
   estudar: { t: 'Área de estudo', d: 'Veja o que revisar hoje e abra todas as ferramentas de estudo.' },
-  artigos: { t: 'Artigos para concurseiros', d: 'Textos para continuar estudando, escolher o concurso, conferir o limite de idade e pedir a isenção da taxa de inscrição.' },
+  artigos: { t: 'Artigos para concurseiros', d: 'Textos para continuar estudando, escolher o concurso, entender o edital e pedir a isenção da taxa de inscrição.' },
   conta: { t: 'Minha conta', d: 'Crie uma conta grátis para salvar seu progresso de estudos.', fora: true },
   sobre: { t: 'Sobre o NT Concursos', d: 'O que é o NT Concursos, como o conteúdo é feito e como o site se mantém.' },
   contato: { t: 'Contato', d: 'Fale com o NT Concursos.' },

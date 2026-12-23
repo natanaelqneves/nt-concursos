@@ -27,6 +27,29 @@ Para o Supremo Tribunal Federal, o limite de idade só é legítimo quando a [na
 2. **A data que conta.** Pode ser a da publicação do edital, a da matrícula no curso ou outra. Um mês pode mudar tudo.
 3. A lei citada como base do limite.
 
+### A data que conta muda o resultado
+
+Veja um exemplo inventado para mostrar a diferença. Uma pessoa nasceu em 10 de junho de 2002, e o edital aceita candidatos de até 24 anos.
+
+| Data usada pelo edital | Idade nesse dia | Pode concorrer? |
+| --- | --- | --- |
+| Publicação do edital, em 1º de março de 2027 | 24 anos | Sim |
+| Matrícula no curso, em 1º de agosto de 2027 | 25 anos | Não |
+
+O cargo e a pessoa são os mesmos, e o resultado é oposto. Por isso, não confie só no número que aparece no anúncio do concurso: procure no edital a frase que diz em que dia a idade será contada.
+
+### “Até 24” e “menos de 24” são diferentes
+
+- **Até 24 anos** costuma incluir quem já fez 24 e ainda não fez 25.
+- **Menos de 24 anos** exclui quem já completou 24.
+- **Não completar 25 anos até tal data** é outra forma de dizer que o limite é ter 24 naquele dia.
+
+Quando a redação deixar dúvida, pergunte à banca pelo canal oficial e guarde a resposta por escrito.
+
+### Se você ainda não tem 18 anos
+
+Muitos editais permitem fazer a prova antes dos 18, porque a idade mínima é cobrada só na posse ou na matrícula. Outros cobram já na inscrição. Faça a conta com o calendário do concurso: entre a prova e a nomeação podem passar meses, e às vezes esse tempo é o que falta para o aniversário.
+
 ### Passou da idade para uma carreira?
 
 Você perdeu uma porta, não a casa. Quem queria a farda pode procurar cargos civis na mesma área, como os administrativos das polícias, da Justiça e da segurança pública. Procure um edital sem idade máxima e aproveite o que já estudou.

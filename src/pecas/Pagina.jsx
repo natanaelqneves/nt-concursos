@@ -1,8 +1,9 @@
-// Moldura das páginas de ferramenta: título, explicação, guia de uso, anúncio e notebooks.
+// Moldura das páginas de ferramenta: título, explicação, guia de uso, exemplo, perguntas e anúncio. Os notebooks aparecem só em Materiais.
 import { useEffect, useRef, useState } from 'react';
 import { ArrowRight, ChevronLeft, ChevronRight, Laptop } from 'lucide-react';
 import ESTUDOS from '../dados/estudos.json';
 import GUIAS from '../dados/guias.json';
+import MAIS from '../dados/mais.json';
 import { ADSENSE, BLOCO } from '../config.js';
 import { NOTEBOOKS, PAGINAS, RESSALVA, TOPO } from '../ferramentas.js';
 import { Abre, Caixa, cx } from './base.jsx';
@@ -17,6 +18,15 @@ function Guia({ id }) {
     </div>
     {e && <Abre r="O que dizem os estudos" className="mt-4 border-t border-line pt-2"><p className="max-w-prose">{e[0]}</p><p className="mt-2 max-w-prose text-sm text-soft">Fonte: {e[1].map(([n, u], i) => <span key={u}>{i > 0 && '; '}<a className="text-pen underline underline-offset-4" href={u} target="_blank" rel="noopener">{n}</a></span>)}. {RESSALVA}</p></Abre>}
   </Caixa>;
+}
+// Exemplo resolvido e perguntas frequentes, em src/dados/mais.json.
+export function Mais({ id }) {
+  const m = MAIS[id];
+  if (!m) return null;
+  return <div className="mt-10 grid items-start gap-x-12 gap-y-8 lg:grid-cols-2">
+    <section><h2 className="text-xl font-bold">{m.t}</h2>{m.p.map(x => <p key={x} className="mt-3 max-w-prose">{x}</p>)}</section>
+    <section><h2 className="text-xl font-bold">Perguntas frequentes</h2><dl>{m.f.map(([q, r]) => <div key={q} className="mt-3 max-w-prose"><dt className="font-semibold">{q}</dt><dd className="mt-1 text-soft">{r}</dd></div>)}</dl></section>
+  </div>;
 }
 export function Anuncio() {
   return ADSENSE && BLOCO ? <Espaco /> : null;
@@ -49,7 +59,8 @@ export default function Pagina({ id, intro, children }) {
     {topo && <p className="mt-3 inline-block rounded-full bg-tint px-3 py-1 text-sm font-semibold text-pen">Uma das três com maior evidência</p>}
     <div className="mt-8 grid gap-4">{children}</div>
     <Guia id={id} />
+    <Mais id={id} />
+    {id === 'materiais' && <Notebooks className="mt-12" />}
     <Anuncio />
-    <Notebooks className="mt-12" />
   </Moldura>;
 }

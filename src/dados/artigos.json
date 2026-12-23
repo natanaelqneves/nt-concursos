@@ -4,7 +4,7 @@
   "d": "Compare-se menos: por que cada concurseiro passa em um prazo diferente e o que medir enquanto a aprovação não vem.",
   "g": "Para não desistir",
   "data": "2026-12-23",
-  "min": 2,
+  "min": 4,
   "usar": [
    "registro",
    "painel"
@@ -19,12 +19,12 @@
   "d": "Como usar a última prova para descobrir onde você perde pontos e mudar o plano antes da próxima.",
   "g": "Para não desistir",
   "data": "2026-12-23",
-  "min": 2,
+  "min": 4,
   "usar": [
    "erros"
   ],
   "leia": [
-   "cada-um-no-seu-tempo",
+   "estudar-por-questoes",
    "voltar-a-estudar"
   ]
  },
@@ -33,7 +33,7 @@
   "d": "Um recomeço em quatro semanas para quem parou de estudar para concursos por meses ou anos.",
   "g": "Para não desistir",
   "data": "2026-12-23",
-  "min": 2,
+  "min": 4,
   "usar": [
    "cronograma",
    "revisoes"
@@ -48,14 +48,14 @@
   "d": "Uma história real de aprovação na primeira tentativa e um plano simples para a sua primeira prova.",
   "g": "Para escolher e planejar",
   "data": "2026-12-23",
-  "min": 2,
+  "min": 3,
   "usar": [
    "edital",
    "simulado"
   ],
   "leia": [
-   "estudar-trabalhando",
-   "reprovei-de-novo"
+   "como-ler-o-edital",
+   "estudar-por-questoes"
   ]
  },
  "estudar-trabalhando": {
@@ -63,7 +63,7 @@
   "d": "Como encontrar horas de estudo trabalhando o dia todo, com um exemplo de semana de seis horas.",
   "g": "Para escolher e planejar",
   "data": "2026-12-23",
-  "min": 2,
+  "min": 4,
   "usar": [
    "pomodoro",
    "registro"
@@ -78,7 +78,7 @@
   "d": "Concurso, faculdade ou os dois: como escolher depois do ensino médio, com vagas e idades mínimas.",
   "g": "Para escolher e planejar",
   "data": "2026-12-23",
-  "min": 2,
+  "min": 3,
   "usar": [
    "edital",
    "apostilas"
@@ -93,7 +93,7 @@
   "d": "O que a lei diz sobre idade, dados de aprovados e cuidados para quem começa depois dos 40 ou dos 50.",
   "g": "Para escolher e planejar",
   "data": "2026-12-23",
-  "min": 2,
+  "min": 4,
   "usar": [
    "edital",
    "cronograma"
@@ -108,7 +108,7 @@
   "d": "Tabela de idade mínima e máxima por carreira e a mudança para PM e Bombeiros.",
   "g": "Para escolher e planejar",
   "data": "2026-12-23",
-  "min": 2,
+  "min": 4,
   "usar": [
    "edital"
   ],
@@ -117,12 +117,102 @@
    "concurso-ou-faculdade"
   ]
  },
+ "como-ler-o-edital": {
+  "t": "Como ler um edital de concurso sem se perder",
+  "d": "O que procurar no edital, em que ordem, e como transformar as regras em um plano de estudo.",
+  "g": "Para entender o edital e a prova",
+  "data": "2026-12-23",
+  "min": 3,
+  "usar": [
+   "edital",
+   "nota"
+  ],
+  "leia": [
+   "cadastro-de-reserva",
+   "isencao-da-taxa"
+  ]
+ },
+ "chutar-ou-deixar-em-branco": {
+  "t": "Chutar ou deixar em branco? A conta para cada tipo de prova",
+  "d": "Quando responder e quando deixar em branco, com a conta para provas com e sem desconto por erro.",
+  "g": "Para entender o edital e a prova",
+  "data": "2026-12-23",
+  "min": 4,
+  "usar": [
+   "simulado",
+   "nota"
+  ],
+  "leia": [
+   "semana-da-prova",
+   "estudar-por-questoes"
+  ]
+ },
+ "estudar-por-questoes": {
+  "t": "Como estudar por questões sem virar adivinhação",
+  "d": "Quando começar, quantas questões fazer por dia e como corrigir para aprender com cada erro.",
+  "g": "Para entender o edital e a prova",
+  "data": "2026-12-23",
+  "min": 3,
+  "usar": [
+   "erros",
+   "mistura"
+  ],
+  "leia": [
+   "chutar-ou-deixar-em-branco",
+   "reprovei-de-novo"
+  ]
+ },
+ "semana-da-prova": {
+  "t": "A semana da prova: o que fazer em cada dia",
+  "d": "Roteiro da última semana antes do concurso, com lista do que levar e divisão do tempo de prova.",
+  "g": "Para entender o edital e a prova",
+  "data": "2026-12-23",
+  "min": 3,
+  "usar": [
+   "simulado",
+   "erros"
+  ],
+  "leia": [
+   "chutar-ou-deixar-em-branco",
+   "recurso-contra-gabarito"
+  ]
+ },
+ "recurso-contra-gabarito": {
+  "t": "Recurso contra o gabarito: quando vale e como escrever",
+  "d": "Prazos, motivos aceitos, estrutura do texto e um exemplo de recurso contra questão de concurso.",
+  "g": "Para entender o edital e a prova",
+  "data": "2026-12-23",
+  "min": 3,
+  "usar": [
+   "prompts",
+   "nota"
+  ],
+  "leia": [
+   "como-ler-o-edital",
+   "semana-da-prova"
+  ]
+ },
+ "cadastro-de-reserva": {
+  "t": "Cadastro de reserva: vale a pena fazer a prova?",
+  "d": "O que significa passar em cadastro de reserva, quanto tempo a lista vale e como decidir se compensa.",
+  "g": "Para entender o edital e a prova",
+  "data": "2026-12-23",
+  "min": 3,
+  "usar": [
+   "edital",
+   "nota"
+  ],
+  "leia": [
+   "como-ler-o-edital",
+   "passar-no-primeiro-concurso"
+  ]
+ },
  "isencao-da-taxa": {
   "t": "Isenção da taxa de inscrição: quem tem direito e quais são os tipos",
   "d": "Quem pode fazer concurso sem pagar: CadÚnico, doadores, estudantes, mesários e outros tipos de isenção.",
   "g": "Para não pagar a inscrição",
   "data": "2026-12-23",
-  "min": 3,
+  "min": 5,
   "usar": [
    "edital"
   ],
@@ -136,7 +226,7 @@
   "d": "Passo a passo para pedir a isenção da taxa de inscrição e o que fazer se o pedido for negado.",
   "g": "Para não pagar a inscrição",
   "data": "2026-12-23",
-  "min": 3,
+  "min": 5,
   "usar": [
    "edital"
   ],
