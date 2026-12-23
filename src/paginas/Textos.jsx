@@ -22,7 +22,7 @@ export const sobre = () => <Texto id="sobre">
     <h2>Encontrou um erro?</h2>
     <p>Avise pela <Elo para="contato">página de contato</Elo>, com o endereço da página e o trecho. Se o erro se confirmar na fonte, o texto é corrigido.</p>
     <h2>Como o site se mantém</h2>
-    <p>O uso é grátis. O site pode exibir anúncios e links de afiliados, sempre identificados. Uma compra por link de afiliado pode gerar comissão para o site, sem custo extra para você. Isso não muda o conteúdo dos artigos, e os links de produtos ficam na página de materiais.</p>
+    <p>O uso é grátis. O site pode exibir anúncios do Google, identificados como publicidade, para pagar os custos. Os anúncios não mudam o conteúdo dos artigos.</p>
     <h2>Direitos</h2>
     <p>Textos, ferramentas, apostilas e planilhas são do NT Concursos. Marcas citadas, como as de bancas, lojas e aplicativos de IA, pertencem aos seus donos e aparecem só para identificação.</p>
     {!TESTE && <p>A letra Onest, os ícones Lucide e as bibliotecas do site têm <a href="/licencas.txt">licenças abertas</a>.</p>}
@@ -50,8 +50,8 @@ export const privacidade = () => <Texto id="privacidade">
     <p>Você pode desativar a personalização nas <a href="https://adssettings.google.com/">Configurações de anúncios do Google</a> e conhecer opções de outros fornecedores em <a href="https://www.aboutads.info/">aboutads.info</a>. Veja também <a href="https://policies.google.com/technologies/partner-sites?hl=pt-BR">como o Google usa dados de sites parceiros</a>.</p>
     {SPOTIFY && <><h2>Músicas do Spotify</h2>
     <p>O player do Spotify só é carregado quando você toca no botão. A partir daí, o Spotify recebe dados do seu acesso, como endereço IP e cookies, conforme a política dele.</p>
-    </>}<h2>Links externos e afiliados</h2>
-    <p>Lojas, cursos e ferramentas de IA abertos a partir daqui têm políticas próprias. Links de afiliados podem usar cookies da loja para identificar que a visita veio deste site.</p>
+    </>}<h2>Links externos</h2>
+    <p>Os sites abertos a partir daqui, como os de órgãos públicos, notícias e ferramentas de IA, têm políticas próprias.</p>
     <h2>Seus direitos</h2>
     <p>A Lei Geral de Proteção de Dados (Lei 13.709/2018) garante, entre outros, os direitos de confirmar o tratamento, acessar, corrigir e pedir a exclusão de dados pessoais. Para isso, escreva para <Email />.</p>
     <h2>Mudanças</h2>
